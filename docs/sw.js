@@ -1,4 +1,4 @@
-/* Service worker for the Myanmar Fonts PWA. Same-origin assets only. */
+/* Service worker for the Myanmar Fonts PWA. Local font files only; no external CDN. */
 const CACHE = "mmfonts-v3";
 const SCOPE = self.registration.scope;
 
@@ -33,7 +33,7 @@ self.addEventListener("fetch", (event) => {
   if (request.method !== "GET") return;
 
   const url = new URL(request.url);
-  // Never cache jsDelivr font downloads — they are user-owned content.
+  // Fonts are served from this app's public/fonts copies; ignore external URLs.
   if (url.origin !== self.location.origin) return;
 
   if (request.mode === "navigate") {
