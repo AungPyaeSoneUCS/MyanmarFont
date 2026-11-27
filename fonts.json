@@ -1,0 +1,20 @@
+{
+  "_about": "Fonts are auto-discovered from public/fonts/<group>/*.ttf. This file only holds OPTIONAL overrides: groups keyed by folder name, fonts keyed by 'folder/file' (case-insensitive). Each font override accepts name, localName, weight and italic. Unicode, Win, Zawgyi and older Myanmar fonts are all included as-is. Leave the objects empty to use values detected from the TTF.",
+  "groups": {},
+  "fonts": {
+    "Patauk/Padauk.ttf": {
+      "name": "Padauk"
+    },
+    "Patauk/PadaukBold.ttf": {
+      "name": "Padauk Bold",
+      "weight": 700
+    },
+    "Patauk/PadaukBook.ttf": {
+      "name": "Padauk Book"
+    },
+    "Patauk/PadaukBookBold.ttf": {
+      "name": "Padauk Book Bold",
+      "weight": 700
+    }
+  }
+}
