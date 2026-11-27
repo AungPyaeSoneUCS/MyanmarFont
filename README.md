@@ -16,6 +16,9 @@ removed, so the site uses the default GitHub Pages domain.
 - **Font files load only from `public/fonts/<group>/<file>`**, exposed locally as
   `/fonts/<group>/<file>`. `docs/` and `out/` are published build artifacts, not
   font sources; no CDN or external font URL is used.
+- Preview `@font-face` rules use **only** that bundled URL — no `local()` source
+  and no font-name fallback — so a same-named font installed on the visitor's
+  computer cannot replace the scanned TTF.
 - Live Myanmar text previews with the weight detected from each TTF.
 - **Left side:** collapsible Group filter working with the search box, plus a
   short note about the included font encodings.
@@ -133,7 +136,7 @@ fonts.json (optional)       ─────────────────>
 1. Walks every immediate subfolder of `public/fonts`; the **folder name is the
    group title** (slugified into the filter key) and every `.ttf` / `.TTF`
    inside becomes a font card. Duplicate files in different folders are kept.
-2. Reads each TTF's `name` table for the display name, `local()` name, subfamily
+2. Reads each TTF's `name` table for the display name, internal name, subfamily
    and weight (Regular / Bold / Light / …). Legacy UTF-8 and mixed-endian name
    tables are decoded correctly.
 3. Derives a unique CSS family per file (duplicate names get the group suffix),
@@ -169,17 +172,19 @@ Keys are case-insensitive `folder/file` paths. Supported overrides: `name`,
   left panel can be collapsed independently and that state is remembered in
   `localStorage`.
 - **Previews:** one `@font-face` per scanned TTF is injected into a single
-  `<style id="mmfont-preview-faces">` tag. One scanned file = one card. The
-  right-side panel controls the sample text and typography for every card.
+  `<style id="mmfont-preview-faces">` tag. One scanned file = one card, and its
+  face points only at that card's `/fonts/<group>/<file>` URL. The right-side
+  panel controls the same sample text and typography for every card; each card
+  differs only by the font file it renders.
 - **View mode:** list/grid buttons in the header next to the GitHub icon.
 - **Theme:** a day/night switch, also beside the GitHub icon, toggles a `.dark`
   class on `<html>` with modern hover/select transitions across every page. The
   choice is saved in `localStorage` and applied before first paint so there is
   no flash; it also follows the OS preference on a first visit.
 - **Copy / download:** copy emits the card's CSS using the same local
-  `/fonts/<group>/<file>` URL the preview uses; download fetches the selected
-  weight from that URL. Admin-uploaded fonts use their in-browser data URL. No
-  CDN is involved.
+  `/fonts/<group>/<file>` URL the preview uses, with no `local()` or CDN source;
+  download fetches the selected weight from that URL. Admin-uploaded fonts use
+  their in-browser data URL.
 - **Group headings** are plain titles with a count badge, colored by a stable
   hash of the folder key — adding folders needs no palette edit.
 - **State:** preview settings, collapsed group section, theme and uploaded fonts

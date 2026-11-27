@@ -2,6 +2,7 @@ import React from "react";
 import { fireEvent, render, screen } from "@testing-library/react";
 import { beforeEach, describe, expect, test, vi } from "vitest";
 import App from "@/App";
+import { DEFAULT_PREVIEW_TEXT } from "@/Context/mmfontContext";
 import { allFonts, fontCatalog } from "@/data/fontCatalog.generated";
 
 const localStorageMock = {
@@ -44,6 +45,14 @@ describe("App integration tests", () => {
     expect(screen.getByText("Font Size")).toBeInTheDocument();
     expect(screen.getByText("Line Height")).toBeInTheDocument();
     expect(screen.getByText("View Mode")).toBeInTheDocument();
+  });
+
+  test("every font card renders the same global preview text", () => {
+    renderApp();
+    const previews = screen
+      .getAllByText(DEFAULT_PREVIEW_TEXT)
+      .filter((element) => element.tagName !== "TEXTAREA");
+    expect(previews).toHaveLength(allFonts.length);
   });
 
   test("view mode sits beside the GitHub link in the header", () => {
@@ -113,6 +122,8 @@ describe("App integration tests", () => {
     expect(faces?.textContent).not.toContain("/SIL/");
     expect(faces?.textContent).not.toContain("/docs/");
     expect(faces?.textContent).not.toContain("cdn.jsdelivr");
+    expect(faces?.textContent).not.toContain("local(");
+    expect(faces?.textContent).toContain(`src:url("${sampleFont.filePath}")`);
   });
 
   test("a font's detected weight is used in its preview face", () => {

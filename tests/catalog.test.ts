@@ -67,12 +67,13 @@ describe("scanned font catalog", () => {
     );
   });
 
-  test("generated CSS has one face per scanned font", () => {
+  test("generated CSS has one face per scanned font, with no local() source", () => {
     const css = readFileSync(join(root, "public", "mmfonts.css"), "utf8");
     const faces = css.match(/@font-face\s*\{/g) ?? [];
     expect(faces).toHaveLength(diskFiles.length);
+    expect(css).not.toContain("local(");
     for (const font of allFonts) {
-      expect(css).toContain(`url("./${font.filePath.replace(/^\//, "")}")`);
+      expect(css).toContain(`src:url("./${font.filePath.replace(/^\//, "")}")`);
     }
   });
 

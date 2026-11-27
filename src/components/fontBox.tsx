@@ -17,7 +17,9 @@ const FONT_STYLE_TAG_ID = "mmfont-preview-faces";
 const injectedPreviewFamilies = new Set<string>();
 
 // All weights of a family share one previewFamily and differ by font-weight /
-// font-style, so the browser picks the right file the same way Google Fonts does.
+// font-style. Only the bundled /fonts/<group>/<file> URL is a source: no
+// local() fallback, so an identically named system font can never replace the
+// TTF that was scanned into this catalog.
 const ensurePreviewFaces = (fontDefinition: AppFontDefinition) => {
   if (
     typeof document === "undefined" ||
@@ -44,7 +46,7 @@ const ensurePreviewFaces = (fontDefinition: AppFontDefinition) => {
       (variant) =>
         `@font-face{font-family:"${fontDefinition.previewFamily}";` +
         `font-weight:${variant.weight};font-style:${variant.italic ? "italic" : "normal"};` +
-        `src:local("${variant.localName}"),url("${getPublicFontUrl(variant.filePath)}") format("truetype");` +
+        `src:url("${getPublicFontUrl(variant.filePath)}") format("truetype");` +
         `font-display:swap;}`,
     )
     .join("");
@@ -106,7 +108,7 @@ export const FontBox: React.FC<FontBoxProps> = React.memo(({ fontDefinition }) =
         (variant) =>
           `@font-face {font-family:"${fontDefinition.cssFamily}";` +
           `font-weight:${variant.weight};font-style:${variant.italic ? "italic" : "normal"};` +
-          `src:local('${variant.localName}'),url('${getPublicFontUrl(variant.filePath)}') format('truetype');}`,
+          `src:url('${getPublicFontUrl(variant.filePath)}') format('truetype');}`,
       )
       .join("\n");
 
@@ -230,7 +232,7 @@ export const FontBox: React.FC<FontBoxProps> = React.memo(({ fontDefinition }) =
         <div
           className="break-words text-gray-900 dark:text-slate-100"
           style={{
-            fontFamily: `"${fontDefinition.previewFamily}", "${fontDefinition.displayName}", sans-serif`,
+            fontFamily: `"${fontDefinition.previewFamily}", sans-serif`,
             fontSize: fontSize + "px",
             lineHeight: lineHeight,
             fontWeight: selected.weight,

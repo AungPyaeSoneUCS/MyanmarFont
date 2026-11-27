@@ -389,17 +389,18 @@ await writeFile(join(ROOT, "src/data/fontCatalog.generated.ts"), generatedTs, "u
 
 // --- emit public/mmfonts.css -------------------------------------------------
 // Relative ./fonts/ URLs keep working when the site is served under a base path.
+// No local() source: a same-named font installed on the visitor's computer must
+// not silently replace the bundled TTF in a preview or copied CSS.
 const css =
   entries
     .map((f) => {
       const url = `./fonts/${f.folder}/${f.file}`.replace(/"/g, "%22");
-      const local = f.localName.replace(/['\\]/g, "");
       return (
         `@font-face {\n` +
         `    font-family:"${f.cssFamily}";\n` +
         `    font-style: ${f.italic ? "italic" : "normal"};\n` +
         `    font-weight: ${f.weight};\n` +
-        `    src:local('${local}'),url("${url}") format('truetype');\n` +
+        `    src:url("${url}") format('truetype');\n` +
         `}\n` +
         `.mmfont-${f.cssFamily} {\n` +
         `    font-family: "${f.cssFamily}";\n` +

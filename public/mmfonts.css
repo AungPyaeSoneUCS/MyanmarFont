@@ -2,7 +2,7 @@
     font-family:"2KU4-001";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 001'),url("./fonts/2KU4/2KU4001_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4001_.TTF") format('truetype');
 }
 .mmfont-2KU4-001 {
     font-family: "2KU4-001";
@@ -12,7 +12,7 @@
     font-family:"2KU4-002";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 002'),url("./fonts/2KU4/2KU4002_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4002_.TTF") format('truetype');
 }
 .mmfont-2KU4-002 {
     font-family: "2KU4-002";
@@ -22,7 +22,7 @@
     font-family:"2KU4-003";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 003'),url("./fonts/2KU4/2KU4003_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4003_.TTF") format('truetype');
 }
 .mmfont-2KU4-003 {
     font-family: "2KU4-003";
@@ -32,7 +32,7 @@
     font-family:"2KU4-004";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 004'),url("./fonts/2KU4/2KU4004_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4004_.TTF") format('truetype');
 }
 .mmfont-2KU4-004 {
     font-family: "2KU4-004";
@@ -42,7 +42,7 @@
     font-family:"2KU4-005";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 005'),url("./fonts/2KU4/2KU4005_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4005_.TTF") format('truetype');
 }
 .mmfont-2KU4-005 {
     font-family: "2KU4-005";
@@ -52,7 +52,7 @@
     font-family:"2KU4-011";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 011'),url("./fonts/2KU4/2KU4011_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4011_.TTF") format('truetype');
 }
 .mmfont-2KU4-011 {
     font-family: "2KU4-011";
@@ -62,7 +62,7 @@
     font-family:"2KU4-012";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 012'),url("./fonts/2KU4/2KU4012_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4012_.TTF") format('truetype');
 }
 .mmfont-2KU4-012 {
     font-family: "2KU4-012";
@@ -72,7 +72,7 @@
     font-family:"2KU4-013";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 013'),url("./fonts/2KU4/2KU4013_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4013_.TTF") format('truetype');
 }
 .mmfont-2KU4-013 {
     font-family: "2KU4-013";
@@ -82,7 +82,7 @@
     font-family:"2KU4-014";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 014'),url("./fonts/2KU4/2KU4014_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4014_.TTF") format('truetype');
 }
 .mmfont-2KU4-014 {
     font-family: "2KU4-014";
@@ -92,7 +92,7 @@
     font-family:"2KU4-015";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 015'),url("./fonts/2KU4/2KU4015_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4015_.TTF") format('truetype');
 }
 .mmfont-2KU4-015 {
     font-family: "2KU4-015";
@@ -102,7 +102,7 @@
     font-family:"2KU4-021";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 021'),url("./fonts/2KU4/2KU4021_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4021_.TTF") format('truetype');
 }
 .mmfont-2KU4-021 {
     font-family: "2KU4-021";
@@ -112,7 +112,7 @@
     font-family:"2KU4-022";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 022'),url("./fonts/2KU4/2KU4022_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4022_.TTF") format('truetype');
 }
 .mmfont-2KU4-022 {
     font-family: "2KU4-022";
@@ -122,7 +122,7 @@
     font-family:"2KU4-023";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 023'),url("./fonts/2KU4/2KU4023_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4023_.TTF") format('truetype');
 }
 .mmfont-2KU4-023 {
     font-family: "2KU4-023";
@@ -132,7 +132,7 @@
     font-family:"2KU4-024";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 024'),url("./fonts/2KU4/2KU4024_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4024_.TTF") format('truetype');
 }
 .mmfont-2KU4-024 {
     font-family: "2KU4-024";
@@ -142,7 +142,7 @@
     font-family:"2KU4-025";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 025'),url("./fonts/2KU4/2KU4025_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4025_.TTF") format('truetype');
 }
 .mmfont-2KU4-025 {
     font-family: "2KU4-025";
@@ -152,7 +152,7 @@
     font-family:"2KU4-031";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 031'),url("./fonts/2KU4/2KU4031_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4031_.TTF") format('truetype');
 }
 .mmfont-2KU4-031 {
     font-family: "2KU4-031";
@@ -162,7 +162,7 @@
     font-family:"2KU4-032";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 032'),url("./fonts/2KU4/2KU4032_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4032_.TTF") format('truetype');
 }
 .mmfont-2KU4-032 {
     font-family: "2KU4-032";
@@ -172,7 +172,7 @@
     font-family:"2KU4-033";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 033'),url("./fonts/2KU4/2KU4033_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4033_.TTF") format('truetype');
 }
 .mmfont-2KU4-033 {
     font-family: "2KU4-033";
@@ -182,7 +182,7 @@
     font-family:"2KU4-034";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 034'),url("./fonts/2KU4/2KU4034_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4034_.TTF") format('truetype');
 }
 .mmfont-2KU4-034 {
     font-family: "2KU4-034";
@@ -192,7 +192,7 @@
     font-family:"2KU4-035";
     font-style: normal;
     font-weight: 400;
-    src:local('2KU4 035'),url("./fonts/2KU4/2KU4035_.TTF") format('truetype');
+    src:url("./fonts/2KU4/2KU4035_.TTF") format('truetype');
 }
 .mmfont-2KU4-035 {
     font-family: "2KU4-035";
@@ -202,7 +202,7 @@
     font-family:"KingChit";
     font-style: normal;
     font-weight: 400;
-    src:local('KingChit'),url("./fonts/KING/KingChit.TTF") format('truetype');
+    src:url("./fonts/KING/KingChit.TTF") format('truetype');
 }
 .mmfont-KingChit {
     font-family: "KingChit";
@@ -212,7 +212,7 @@
     font-family:"KingMingalar";
     font-style: normal;
     font-weight: 400;
-    src:local('KingMingalar'),url("./fonts/KING/KingMangalar.TTF") format('truetype');
+    src:url("./fonts/KING/KingMangalar.TTF") format('truetype');
 }
 .mmfont-KingMingalar {
     font-family: "KingMingalar";
@@ -222,7 +222,7 @@
     font-family:"KingNANG";
     font-style: normal;
     font-weight: 400;
-    src:local('KingNANG'),url("./fonts/KING/KingNANG.TTF") format('truetype');
+    src:url("./fonts/KING/KingNANG.TTF") format('truetype');
 }
 .mmfont-KingNANG {
     font-family: "KingNANG";
@@ -232,7 +232,7 @@
     font-family:"KingOval";
     font-style: normal;
     font-weight: 400;
-    src:local('KingOval'),url("./fonts/KING/KingOval.TTF") format('truetype');
+    src:url("./fonts/KING/KingOval.TTF") format('truetype');
 }
 .mmfont-KingOval {
     font-family: "KingOval";
@@ -242,7 +242,7 @@
     font-family:"KingPress";
     font-style: normal;
     font-weight: 400;
-    src:local('KingPress'),url("./fonts/KING/KingPress.TTF") format('truetype');
+    src:url("./fonts/KING/KingPress.TTF") format('truetype');
 }
 .mmfont-KingPress {
     font-family: "KingPress";
@@ -252,7 +252,7 @@
     font-family:"KingSilver";
     font-style: normal;
     font-weight: 400;
-    src:local('KingSilver'),url("./fonts/KING/KingSilver.TTF") format('truetype');
+    src:url("./fonts/KING/KingSilver.TTF") format('truetype');
 }
 .mmfont-KingSilver {
     font-family: "KingSilver";
@@ -262,7 +262,7 @@
     font-family:"KingYoma";
     font-style: normal;
     font-weight: 400;
-    src:local('KingYoma'),url("./fonts/KING/KingYoma.TTF") format('truetype');
+    src:url("./fonts/KING/KingYoma.TTF") format('truetype');
 }
 .mmfont-KingYoma {
     font-family: "KingYoma";
@@ -272,7 +272,7 @@
     font-family:"KnoteArtHouse01";
     font-style: normal;
     font-weight: 400;
-    src:local('KnoteArtHouse01'),url("./fonts/Knote Art House/Knote Art House 01.ttf") format('truetype');
+    src:url("./fonts/Knote Art House/Knote Art House 01.ttf") format('truetype');
 }
 .mmfont-KnoteArtHouse01 {
     font-family: "KnoteArtHouse01";
@@ -282,7 +282,7 @@
     font-family:"KnoteArtHouse02";
     font-style: normal;
     font-weight: 400;
-    src:local('KnoteArtHouse02'),url("./fonts/Knote Art House/Knote Art House 02.ttf") format('truetype');
+    src:url("./fonts/Knote Art House/Knote Art House 02.ttf") format('truetype');
 }
 .mmfont-KnoteArtHouse02 {
     font-family: "KnoteArtHouse02";
@@ -292,7 +292,7 @@
     font-family:"KnoteArtHouse03";
     font-style: normal;
     font-weight: 400;
-    src:local('KnoteArtHouse03'),url("./fonts/Knote Art House/Knote Art House 03.ttf") format('truetype');
+    src:url("./fonts/Knote Art House/Knote Art House 03.ttf") format('truetype');
 }
 .mmfont-KnoteArtHouse03 {
     font-family: "KnoteArtHouse03";
@@ -302,7 +302,7 @@
     font-family:"KnoteArtHouse04";
     font-style: normal;
     font-weight: 400;
-    src:local('KnoteArtHouse04'),url("./fonts/Knote Art House/Knote Art House 04.ttf") format('truetype');
+    src:url("./fonts/Knote Art House/Knote Art House 04.ttf") format('truetype');
 }
 .mmfont-KnoteArtHouse04 {
     font-family: "KnoteArtHouse04";
@@ -312,7 +312,7 @@
     font-family:"KnoteArtHouse05";
     font-style: normal;
     font-weight: 400;
-    src:local('KnoteArtHouse05'),url("./fonts/Knote Art House/Knote Art House 05.ttf") format('truetype');
+    src:url("./fonts/Knote Art House/Knote Art House 05.ttf") format('truetype');
 }
 .mmfont-KnoteArtHouse05 {
     font-family: "KnoteArtHouse05";
@@ -322,7 +322,7 @@
     font-family:"Masterpiece-Design-meg-font";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Design'),url("./fonts/MEG Font/MEG Design.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG Design.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Design-meg-font {
     font-family: "Masterpiece-Design-meg-font";
@@ -332,7 +332,7 @@
     font-family:"Masterpiece-Design-meg-font-MEG-DesignB";
     font-style: normal;
     font-weight: 700;
-    src:local('Masterpiece Design Bold'),url("./fonts/MEG Font/MEG DesignB.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG DesignB.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Design-meg-font-MEG-DesignB {
     font-family: "Masterpiece-Design-meg-font-MEG-DesignB";
@@ -342,7 +342,7 @@
     font-family:"Masterpiece-Design-Outline";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Design Outline'),url("./fonts/MEG Font/MEG DesignO.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG DesignO.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Design-Outline {
     font-family: "Masterpiece-Design-Outline";
@@ -352,7 +352,7 @@
     font-family:"Masterpiece-Diploma";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Diploma'),url("./fonts/MEG Font/MEG Diploma.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG Diploma.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Diploma {
     font-family: "Masterpiece-Diploma";
@@ -362,7 +362,7 @@
     font-family:"Masterpiece-Diploma-Outline";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Diploma Outline'),url("./fonts/MEG Font/MEG DiplomaO.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG DiplomaO.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Diploma-Outline {
     font-family: "Masterpiece-Diploma-Outline";
@@ -372,7 +372,7 @@
     font-family:"Masterpiece-Freehand";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Freehand'),url("./fonts/MEG Font/MEG Freehand.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG Freehand.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Freehand {
     font-family: "Masterpiece-Freehand";
@@ -382,7 +382,7 @@
     font-family:"Masterpiece-Handscript1";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Handscript1'),url("./fonts/MEG Font/MEG Handscript1.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG Handscript1.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Handscript1 {
     font-family: "Masterpiece-Handscript1";
@@ -392,7 +392,7 @@
     font-family:"Masterpiece-Handscript2";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Handscript2'),url("./fonts/MEG Font/MEG Handscript2.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG Handscript2.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Handscript2 {
     font-family: "Masterpiece-Handscript2";
@@ -402,7 +402,7 @@
     font-family:"Masterpiece-Handscript3";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Handscript3'),url("./fonts/MEG Font/MEG Handscript3.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG Handscript3.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Handscript3 {
     font-family: "Masterpiece-Handscript3";
@@ -412,7 +412,7 @@
     font-family:"Masterpiece-Handscript4";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Handscript4'),url("./fonts/MEG Font/MEG Handscript4.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG Handscript4.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Handscript4 {
     font-family: "Masterpiece-Handscript4";
@@ -422,7 +422,7 @@
     font-family:"Masterpiece-Kids";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Kids'),url("./fonts/MEG Font/MEG Kid.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG Kid.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Kids {
     font-family: "Masterpiece-Kids";
@@ -432,7 +432,7 @@
     font-family:"Masterpiece-Normal-meg-font";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Normal'),url("./fonts/MEG Font/MEG Normal.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG Normal.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Normal-meg-font {
     font-family: "Masterpiece-Normal-meg-font";
@@ -442,7 +442,7 @@
     font-family:"Masterpiece-Normal-meg-font-MEG-NormalB";
     font-style: normal;
     font-weight: 700;
-    src:local('Masterpiece Normal Bold'),url("./fonts/MEG Font/MEG NormalB.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG NormalB.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Normal-meg-font-MEG-NormalB {
     font-family: "Masterpiece-Normal-meg-font-MEG-NormalB";
@@ -452,7 +452,7 @@
     font-family:"Masterpiece-Normal-Outline";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Normal Outline'),url("./fonts/MEG Font/MEG NormalO.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG NormalO.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Normal-Outline {
     font-family: "Masterpiece-Normal-Outline";
@@ -462,7 +462,7 @@
     font-family:"Masterpiece-Octagon";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Octagon'),url("./fonts/MEG Font/MEG Octagon.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG Octagon.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Octagon {
     font-family: "Masterpiece-Octagon";
@@ -472,7 +472,7 @@
     font-family:"Masterpiece-Octagon-Crack";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Octagon Crack'),url("./fonts/MEG Font/MEG OctagonC.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG OctagonC.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Octagon-Crack {
     font-family: "Masterpiece-Octagon-Crack";
@@ -482,7 +482,7 @@
     font-family:"Masterpiece-Octagon-Lines";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Octagon Lines'),url("./fonts/MEG Font/MEG OctagonL.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG OctagonL.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Octagon-Lines {
     font-family: "Masterpiece-Octagon-Lines";
@@ -492,7 +492,7 @@
     font-family:"Masterpiece-Octagon-Outline";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Octagon Outline'),url("./fonts/MEG Font/MEG OctagonO.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG OctagonO.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Octagon-Outline {
     font-family: "Masterpiece-Octagon-Outline";
@@ -502,7 +502,7 @@
     font-family:"Masterpiece-Phonetic";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Phonetic'),url("./fonts/MEG Font/MEG Phonetic.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG Phonetic.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Phonetic {
     font-family: "Masterpiece-Phonetic";
@@ -512,7 +512,7 @@
     font-family:"Masterpiece-Rectangle";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Rectangle'),url("./fonts/MEG Font/MEG Rectangle.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG Rectangle.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Rectangle {
     font-family: "Masterpiece-Rectangle";
@@ -522,7 +522,7 @@
     font-family:"Masterpiece-Rectangle-Outline";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Rectangle Outline'),url("./fonts/MEG Font/MEG RectangleO.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG RectangleO.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Rectangle-Outline {
     font-family: "Masterpiece-Rectangle-Outline";
@@ -532,7 +532,7 @@
     font-family:"Masterpiece-Round-meg-font";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Round'),url("./fonts/MEG Font/MEG Round.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG Round.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Round-meg-font {
     font-family: "Masterpiece-Round-meg-font";
@@ -542,7 +542,7 @@
     font-family:"Masterpiece-Round-meg-font-MEG-RoundB";
     font-style: normal;
     font-weight: 700;
-    src:local('Masterpiece Round Bold'),url("./fonts/MEG Font/MEG RoundB.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG RoundB.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Round-meg-font-MEG-RoundB {
     font-family: "Masterpiece-Round-meg-font-MEG-RoundB";
@@ -552,7 +552,7 @@
     font-family:"Masterpiece-Semi-Oval";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Semi Oval'),url("./fonts/MEG Font/MEG Semioval.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG Semioval.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Semi-Oval {
     font-family: "Masterpiece-Semi-Oval";
@@ -562,7 +562,7 @@
     font-family:"Masterpiece-Semi-Oval-Outline";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Semi Oval Outline'),url("./fonts/MEG Font/MEG SemiovalO.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG SemiovalO.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Semi-Oval-Outline {
     font-family: "Masterpiece-Semi-Oval-Outline";
@@ -572,7 +572,7 @@
     font-family:"Masterpiece-Shade";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Shade'),url("./fonts/MEG Font/MEG Shade.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG Shade.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Shade {
     font-family: "Masterpiece-Shade";
@@ -582,7 +582,7 @@
     font-family:"Masterpiece-Shade-Outline";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Shade Outline'),url("./fonts/MEG Font/MEG ShadeO.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG ShadeO.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Shade-Outline {
     font-family: "Masterpiece-Shade-Outline";
@@ -592,7 +592,7 @@
     font-family:"Masterpiece-Stroke";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Stroke'),url("./fonts/MEG Font/MEG Stroke.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG Stroke.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Stroke {
     font-family: "Masterpiece-Stroke";
@@ -602,7 +602,7 @@
     font-family:"Masterpiece-Stroke-Twin";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece Stroke Twin'),url("./fonts/MEG Font/MEG StrokeT.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG StrokeT.ttf") format('truetype');
 }
 .mmfont-Masterpiece-Stroke-Twin {
     font-family: "Masterpiece-Stroke-Twin";
@@ -612,7 +612,7 @@
     font-family:"Masterpiece-VO-Stroke";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece VO Stroke'),url("./fonts/MEG Font/MEG VOStroke.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG VOStroke.ttf") format('truetype');
 }
 .mmfont-Masterpiece-VO-Stroke {
     font-family: "Masterpiece-VO-Stroke";
@@ -622,7 +622,7 @@
     font-family:"Masterpiece-VO-Stroke-Twin";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece VO Stroke Twin'),url("./fonts/MEG Font/MEG VOStrokeT.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG VOStrokeT.ttf") format('truetype');
 }
 .mmfont-Masterpiece-VO-Stroke-Twin {
     font-family: "Masterpiece-VO-Stroke-Twin";
@@ -632,7 +632,7 @@
     font-family:"Masterpiece-VOval";
     font-style: normal;
     font-weight: 400;
-    src:local('Masterpiece VOval'),url("./fonts/MEG Font/MEG VOval.ttf") format('truetype');
+    src:url("./fonts/MEG Font/MEG VOval.ttf") format('truetype');
 }
 .mmfont-Masterpiece-VOval {
     font-family: "Masterpiece-VOval";
@@ -642,7 +642,7 @@
     font-family:"Padauk";
     font-style: normal;
     font-weight: 400;
-    src:local('ပိတောက်'),url("./fonts/Patauk/Padauk.ttf") format('truetype');
+    src:url("./fonts/Patauk/Padauk.ttf") format('truetype');
 }
 .mmfont-Padauk {
     font-family: "Padauk";
@@ -652,7 +652,7 @@
     font-family:"Padauk-Bold";
     font-style: normal;
     font-weight: 700;
-    src:local('ပိတောက် စာလုံးမဲ'),url("./fonts/Patauk/PadaukBold.ttf") format('truetype');
+    src:url("./fonts/Patauk/PadaukBold.ttf") format('truetype');
 }
 .mmfont-Padauk-Bold {
     font-family: "Padauk-Bold";
@@ -662,7 +662,7 @@
     font-family:"Padauk-Book";
     font-style: normal;
     font-weight: 400;
-    src:local('ပိတောက်စာအုပ်'),url("./fonts/Patauk/PadaukBook.ttf") format('truetype');
+    src:url("./fonts/Patauk/PadaukBook.ttf") format('truetype');
 }
 .mmfont-Padauk-Book {
     font-family: "Padauk-Book";
@@ -672,7 +672,7 @@
     font-family:"Padauk-Book-Bold";
     font-style: normal;
     font-weight: 700;
-    src:local('ပိတောက်စာအုပ် စာလုံးမဲ'),url("./fonts/Patauk/PadaukBookBold.ttf") format('truetype');
+    src:url("./fonts/Patauk/PadaukBookBold.ttf") format('truetype');
 }
 .mmfont-Padauk-Book-Bold {
     font-family: "Padauk-Book-Bold";
@@ -682,7 +682,7 @@
     font-family:"RoyalArtHouse01";
     font-style: normal;
     font-weight: 400;
-    src:local('RoyalArtHouse01'),url("./fonts/Royal-Art House/Royal-Art House 01.ttf") format('truetype');
+    src:url("./fonts/Royal-Art House/Royal-Art House 01.ttf") format('truetype');
 }
 .mmfont-RoyalArtHouse01 {
     font-family: "RoyalArtHouse01";
@@ -692,7 +692,7 @@
     font-family:"RoyalArtHouse02";
     font-style: normal;
     font-weight: 400;
-    src:local('RoyalArtHouse02'),url("./fonts/Royal-Art House/Royal-Art House 02.ttf") format('truetype');
+    src:url("./fonts/Royal-Art House/Royal-Art House 02.ttf") format('truetype');
 }
 .mmfont-RoyalArtHouse02 {
     font-family: "RoyalArtHouse02";
@@ -702,7 +702,7 @@
     font-family:"RoyalArtHouse03";
     font-style: normal;
     font-weight: 700;
-    src:local('RoyalArtHouse03'),url("./fonts/Royal-Art House/Royal-Art House 03.ttf") format('truetype');
+    src:url("./fonts/Royal-Art House/Royal-Art House 03.ttf") format('truetype');
 }
 .mmfont-RoyalArtHouse03 {
     font-family: "RoyalArtHouse03";
@@ -712,7 +712,7 @@
     font-family:"RoyalArtHouse04";
     font-style: normal;
     font-weight: 400;
-    src:local('RoyalArtHouse04'),url("./fonts/Royal-Art House/Royal-Art House 04.ttf") format('truetype');
+    src:url("./fonts/Royal-Art House/Royal-Art House 04.ttf") format('truetype');
 }
 .mmfont-RoyalArtHouse04 {
     font-family: "RoyalArtHouse04";
@@ -722,7 +722,7 @@
     font-family:"RoyalArtHouse05";
     font-style: normal;
     font-weight: 400;
-    src:local('RoyalArtHouse05'),url("./fonts/Royal-Art House/Royal-Art House 05.ttf") format('truetype');
+    src:url("./fonts/Royal-Art House/Royal-Art House 05.ttf") format('truetype');
 }
 .mmfont-RoyalArtHouse05 {
     font-family: "RoyalArtHouse05";
@@ -732,7 +732,7 @@
     font-family:"ShweTheway-U4-031";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 031'),url("./fonts/Shwe Thwe 1 TO 80/S031.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S031.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-031 {
     font-family: "ShweTheway-U4-031";
@@ -742,7 +742,7 @@
     font-family:"ShweTheway-U4-032";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 032'),url("./fonts/Shwe Thwe 1 TO 80/S032.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S032.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-032 {
     font-family: "ShweTheway-U4-032";
@@ -752,7 +752,7 @@
     font-family:"ShweTheway-U4-033";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 033'),url("./fonts/Shwe Thwe 1 TO 80/S033.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S033.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-033 {
     font-family: "ShweTheway-U4-033";
@@ -762,7 +762,7 @@
     font-family:"ShweTheway-U4-034";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 034'),url("./fonts/Shwe Thwe 1 TO 80/S034.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S034.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-034 {
     font-family: "ShweTheway-U4-034";
@@ -772,7 +772,7 @@
     font-family:"ShweTheway-U4-035";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 035'),url("./fonts/Shwe Thwe 1 TO 80/S035.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S035.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-035 {
     font-family: "ShweTheway-U4-035";
@@ -782,7 +782,7 @@
     font-family:"ShweTheway-U4-036";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 036'),url("./fonts/Shwe Thwe 1 TO 80/S036.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S036.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-036 {
     font-family: "ShweTheway-U4-036";
@@ -792,7 +792,7 @@
     font-family:"ShweTheway-U4-037";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 037'),url("./fonts/Shwe Thwe 1 TO 80/S037.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S037.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-037 {
     font-family: "ShweTheway-U4-037";
@@ -802,7 +802,7 @@
     font-family:"ShweTheway-U4-038";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 038'),url("./fonts/Shwe Thwe 1 TO 80/S038.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S038.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-038 {
     font-family: "ShweTheway-U4-038";
@@ -812,7 +812,7 @@
     font-family:"ShweTheway-U4-039";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 039'),url("./fonts/Shwe Thwe 1 TO 80/S039.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S039.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-039 {
     font-family: "ShweTheway-U4-039";
@@ -822,7 +822,7 @@
     font-family:"ShweTheway-U4-040";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 040'),url("./fonts/Shwe Thwe 1 TO 80/S040.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S040.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-040 {
     font-family: "ShweTheway-U4-040";
@@ -832,7 +832,7 @@
     font-family:"ShweTheway-U4-041";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 041'),url("./fonts/Shwe Thwe 1 TO 80/S041.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S041.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-041 {
     font-family: "ShweTheway-U4-041";
@@ -842,7 +842,7 @@
     font-family:"ShweTheway-U4-042";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 042'),url("./fonts/Shwe Thwe 1 TO 80/S042.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S042.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-042 {
     font-family: "ShweTheway-U4-042";
@@ -852,7 +852,7 @@
     font-family:"ShweTheway-U4-043";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 043'),url("./fonts/Shwe Thwe 1 TO 80/S043.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S043.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-043 {
     font-family: "ShweTheway-U4-043";
@@ -862,7 +862,7 @@
     font-family:"ShweTheway-U4-044";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 044'),url("./fonts/Shwe Thwe 1 TO 80/S044.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S044.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-044 {
     font-family: "ShweTheway-U4-044";
@@ -872,7 +872,7 @@
     font-family:"ShweTheway-U4-045";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 045'),url("./fonts/Shwe Thwe 1 TO 80/S045.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S045.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-045 {
     font-family: "ShweTheway-U4-045";
@@ -882,7 +882,7 @@
     font-family:"ShweTheway-U4-046";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 046'),url("./fonts/Shwe Thwe 1 TO 80/S046.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S046.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-046 {
     font-family: "ShweTheway-U4-046";
@@ -892,7 +892,7 @@
     font-family:"ShweTheway-U4-047";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 047'),url("./fonts/Shwe Thwe 1 TO 80/S047.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S047.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-047 {
     font-family: "ShweTheway-U4-047";
@@ -902,7 +902,7 @@
     font-family:"ShweTheway-U4-048";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 048'),url("./fonts/Shwe Thwe 1 TO 80/S048.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S048.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-048 {
     font-family: "ShweTheway-U4-048";
@@ -912,7 +912,7 @@
     font-family:"ShweTheway-U4-049";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 049'),url("./fonts/Shwe Thwe 1 TO 80/S049.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S049.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-049 {
     font-family: "ShweTheway-U4-049";
@@ -922,7 +922,7 @@
     font-family:"ShweTheway-U4-050";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 050'),url("./fonts/Shwe Thwe 1 TO 80/S050.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S050.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-050 {
     font-family: "ShweTheway-U4-050";
@@ -932,7 +932,7 @@
     font-family:"ShweTheway-U4-051";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 051'),url("./fonts/Shwe Thwe 1 TO 80/S051.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S051.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-051 {
     font-family: "ShweTheway-U4-051";
@@ -942,7 +942,7 @@
     font-family:"ShweTheway-U4-052";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 052'),url("./fonts/Shwe Thwe 1 TO 80/S052.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S052.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-052 {
     font-family: "ShweTheway-U4-052";
@@ -952,7 +952,7 @@
     font-family:"ShweTheway-U4-053";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 053'),url("./fonts/Shwe Thwe 1 TO 80/S053.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S053.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-053 {
     font-family: "ShweTheway-U4-053";
@@ -962,7 +962,7 @@
     font-family:"ShweTheway-U4-054";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 054'),url("./fonts/Shwe Thwe 1 TO 80/S054.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S054.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-054 {
     font-family: "ShweTheway-U4-054";
@@ -972,7 +972,7 @@
     font-family:"ShweTheway-U4-055";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 055'),url("./fonts/Shwe Thwe 1 TO 80/S055.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S055.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-055 {
     font-family: "ShweTheway-U4-055";
@@ -982,7 +982,7 @@
     font-family:"ShweTheway-U4-056";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 056'),url("./fonts/Shwe Thwe 1 TO 80/S056.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S056.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-056 {
     font-family: "ShweTheway-U4-056";
@@ -992,7 +992,7 @@
     font-family:"ShweTheway-U4-057";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 057'),url("./fonts/Shwe Thwe 1 TO 80/S057.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S057.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-057 {
     font-family: "ShweTheway-U4-057";
@@ -1002,7 +1002,7 @@
     font-family:"ShweTheway-U4-058";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 058'),url("./fonts/Shwe Thwe 1 TO 80/S058.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S058.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-058 {
     font-family: "ShweTheway-U4-058";
@@ -1012,7 +1012,7 @@
     font-family:"ShweTheway-U4-059";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 059'),url("./fonts/Shwe Thwe 1 TO 80/S059.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S059.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-059 {
     font-family: "ShweTheway-U4-059";
@@ -1022,7 +1022,7 @@
     font-family:"ShweTheway-U4-060";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 060'),url("./fonts/Shwe Thwe 1 TO 80/S060.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S060.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-060 {
     font-family: "ShweTheway-U4-060";
@@ -1032,7 +1032,7 @@
     font-family:"ShweTheway-U4-061";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 061'),url("./fonts/Shwe Thwe 1 TO 80/S061.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S061.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-061 {
     font-family: "ShweTheway-U4-061";
@@ -1042,7 +1042,7 @@
     font-family:"ShweTheway-U4-062";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 062'),url("./fonts/Shwe Thwe 1 TO 80/S062.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S062.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-062 {
     font-family: "ShweTheway-U4-062";
@@ -1052,7 +1052,7 @@
     font-family:"ShweTheway-U4-063";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 063'),url("./fonts/Shwe Thwe 1 TO 80/S063.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S063.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-063 {
     font-family: "ShweTheway-U4-063";
@@ -1062,7 +1062,7 @@
     font-family:"ShweTheway-U4-064";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 064'),url("./fonts/Shwe Thwe 1 TO 80/S064.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S064.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-064 {
     font-family: "ShweTheway-U4-064";
@@ -1072,7 +1072,7 @@
     font-family:"ShweTheway-U4-065";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 065'),url("./fonts/Shwe Thwe 1 TO 80/S065.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S065.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-065 {
     font-family: "ShweTheway-U4-065";
@@ -1082,7 +1082,7 @@
     font-family:"ShweTheway-U4-066";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 066'),url("./fonts/Shwe Thwe 1 TO 80/S066.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S066.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-066 {
     font-family: "ShweTheway-U4-066";
@@ -1092,7 +1092,7 @@
     font-family:"ShweTheway-U4-067";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 067'),url("./fonts/Shwe Thwe 1 TO 80/S067.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S067.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-067 {
     font-family: "ShweTheway-U4-067";
@@ -1102,7 +1102,7 @@
     font-family:"ShweTheway-U4-068";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 068'),url("./fonts/Shwe Thwe 1 TO 80/S068.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S068.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-068 {
     font-family: "ShweTheway-U4-068";
@@ -1112,7 +1112,7 @@
     font-family:"ShweTheway-U4-069";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 069'),url("./fonts/Shwe Thwe 1 TO 80/S069.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S069.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-069 {
     font-family: "ShweTheway-U4-069";
@@ -1122,7 +1122,7 @@
     font-family:"ShweTheway-U4-070";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 070'),url("./fonts/Shwe Thwe 1 TO 80/S070.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S070.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-070 {
     font-family: "ShweTheway-U4-070";
@@ -1132,7 +1132,7 @@
     font-family:"ShweTheway-U4-071";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 071'),url("./fonts/Shwe Thwe 1 TO 80/S071.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S071.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-071 {
     font-family: "ShweTheway-U4-071";
@@ -1142,7 +1142,7 @@
     font-family:"ShweTheway-U4-072";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 072'),url("./fonts/Shwe Thwe 1 TO 80/S072.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S072.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-072 {
     font-family: "ShweTheway-U4-072";
@@ -1152,7 +1152,7 @@
     font-family:"ShweTheway-U4-073";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 073'),url("./fonts/Shwe Thwe 1 TO 80/S073.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S073.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-073 {
     font-family: "ShweTheway-U4-073";
@@ -1162,7 +1162,7 @@
     font-family:"ShweTheway-U4-074";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 074'),url("./fonts/Shwe Thwe 1 TO 80/S074.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S074.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-074 {
     font-family: "ShweTheway-U4-074";
@@ -1172,7 +1172,7 @@
     font-family:"ShweTheway-U4-075";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 075'),url("./fonts/Shwe Thwe 1 TO 80/S075.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S075.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-075 {
     font-family: "ShweTheway-U4-075";
@@ -1182,7 +1182,7 @@
     font-family:"ShweTheway-U4-076";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 076'),url("./fonts/Shwe Thwe 1 TO 80/S076.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S076.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-076 {
     font-family: "ShweTheway-U4-076";
@@ -1192,7 +1192,7 @@
     font-family:"ShweTheway-U4-077";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 077'),url("./fonts/Shwe Thwe 1 TO 80/S077.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S077.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-077 {
     font-family: "ShweTheway-U4-077";
@@ -1202,7 +1202,7 @@
     font-family:"ShweTheway-U4-078";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 078'),url("./fonts/Shwe Thwe 1 TO 80/S078.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S078.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-078 {
     font-family: "ShweTheway-U4-078";
@@ -1212,7 +1212,7 @@
     font-family:"ShweTheway-U4-079";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 079'),url("./fonts/Shwe Thwe 1 TO 80/S079.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S079.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-079 {
     font-family: "ShweTheway-U4-079";
@@ -1222,7 +1222,7 @@
     font-family:"ShweTheway-U4-080";
     font-style: normal;
     font-weight: 400;
-    src:local('ShweTheway U4 080'),url("./fonts/Shwe Thwe 1 TO 80/S080.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/S080.TTF") format('truetype');
 }
 .mmfont-ShweTheway-U4-080 {
     font-family: "ShweTheway-U4-080";
@@ -1232,7 +1232,7 @@
     font-family:"SoftCrack";
     font-style: normal;
     font-weight: 400;
-    src:local('SoftCrack'),url("./fonts/Shwe Thwe 1 TO 80/SOFTC___.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/SOFTC___.TTF") format('truetype');
 }
 .mmfont-SoftCrack {
     font-family: "SoftCrack";
@@ -1242,7 +1242,7 @@
     font-family:"U4-Shwe-Theway-1-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 1'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT001.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT001.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-1-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-1-shwe-thwe-1-to-80";
@@ -1252,7 +1252,7 @@
     font-family:"U4-Shwe-Theway-2-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 2'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT002.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT002.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-2-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-2-shwe-thwe-1-to-80";
@@ -1262,7 +1262,7 @@
     font-family:"U4-Shwe-Theway-3-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 3'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT003.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT003.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-3-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-3-shwe-thwe-1-to-80";
@@ -1272,7 +1272,7 @@
     font-family:"U4-Shwe-Theway-4-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 4'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT004.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT004.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-4-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-4-shwe-thwe-1-to-80";
@@ -1282,7 +1282,7 @@
     font-family:"U4-Shwe-Theway-5-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 5'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT005.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT005.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-5-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-5-shwe-thwe-1-to-80";
@@ -1292,7 +1292,7 @@
     font-family:"U4-Shwe-Theway-6-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 6'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT006.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT006.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-6-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-6-shwe-thwe-1-to-80";
@@ -1302,7 +1302,7 @@
     font-family:"U4-Shwe-Theway-7-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 7'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT007.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT007.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-7-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-7-shwe-thwe-1-to-80";
@@ -1312,7 +1312,7 @@
     font-family:"U4-Shwe-Theway-8-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 8'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT008.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT008.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-8-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-8-shwe-thwe-1-to-80";
@@ -1322,7 +1322,7 @@
     font-family:"U4-Shwe-Theway-9-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 9'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT009.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT009.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-9-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-9-shwe-thwe-1-to-80";
@@ -1332,7 +1332,7 @@
     font-family:"U4-Shwe-Theway-10-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 10'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT010.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT010.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-10-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-10-shwe-thwe-1-to-80";
@@ -1342,7 +1342,7 @@
     font-family:"U4-Shwe-Theway-11-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 11'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT011.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT011.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-11-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-11-shwe-thwe-1-to-80";
@@ -1352,7 +1352,7 @@
     font-family:"U4-Shwe-Theway-12-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 12'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT12.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT12.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-12-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-12-shwe-thwe-1-to-80";
@@ -1362,7 +1362,7 @@
     font-family:"U4-Shwe-Theway-13-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 13'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT13.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT13.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-13-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-13-shwe-thwe-1-to-80";
@@ -1372,7 +1372,7 @@
     font-family:"U4-Shwe-Theway-14-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 14'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT14.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT14.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-14-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-14-shwe-thwe-1-to-80";
@@ -1382,7 +1382,7 @@
     font-family:"U4-Shwe-Theway-15-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 15'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT15.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT15.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-15-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-15-shwe-thwe-1-to-80";
@@ -1392,7 +1392,7 @@
     font-family:"U4-Shwe-Theway-16-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 16'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT16.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT16.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-16-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-16-shwe-thwe-1-to-80";
@@ -1402,7 +1402,7 @@
     font-family:"U4-Shwe-Theway-17-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 17'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT17.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT17.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-17-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-17-shwe-thwe-1-to-80";
@@ -1412,7 +1412,7 @@
     font-family:"U4-Shwe-Theway-18-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 18'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT18.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT18.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-18-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-18-shwe-thwe-1-to-80";
@@ -1422,7 +1422,7 @@
     font-family:"U4-Shwe-Theway-19-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 19'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT19.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT19.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-19-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-19-shwe-thwe-1-to-80";
@@ -1432,7 +1432,7 @@
     font-family:"U4-Shwe-Theway-20-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 20'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT20.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT20.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-20-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-20-shwe-thwe-1-to-80";
@@ -1442,7 +1442,7 @@
     font-family:"U4-Shwe-Theway-21-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 21'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT21.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT21.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-21-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-21-shwe-thwe-1-to-80";
@@ -1452,7 +1452,7 @@
     font-family:"U4-Shwe-Theway-22-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 22'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT22.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT22.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-22-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-22-shwe-thwe-1-to-80";
@@ -1462,7 +1462,7 @@
     font-family:"U4-Shwe-Theway-23-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 23'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT23.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT23.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-23-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-23-shwe-thwe-1-to-80";
@@ -1472,7 +1472,7 @@
     font-family:"U4-Shwe-Theway-24-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 24'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT24.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT24.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-24-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-24-shwe-thwe-1-to-80";
@@ -1482,7 +1482,7 @@
     font-family:"U4-Shwe-Theway-25-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 25'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT25.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT25.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-25-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-25-shwe-thwe-1-to-80";
@@ -1492,7 +1492,7 @@
     font-family:"U4-Shwe-Theway-26-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 26'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT26.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT26.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-26-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-26-shwe-thwe-1-to-80";
@@ -1502,7 +1502,7 @@
     font-family:"U4-Shwe-Theway-27-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 27'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT27.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT27.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-27-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-27-shwe-thwe-1-to-80";
@@ -1512,7 +1512,7 @@
     font-family:"U4-Shwe-Theway-28-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 28'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT28.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT28.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-28-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-28-shwe-thwe-1-to-80";
@@ -1522,7 +1522,7 @@
     font-family:"U4-Shwe-Theway-29-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 29'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT29.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT29.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-29-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-29-shwe-thwe-1-to-80";
@@ -1532,7 +1532,7 @@
     font-family:"U4-Shwe-Theway-30-shwe-thwe-1-to-80";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 30'),url("./fonts/Shwe Thwe 1 TO 80/U4SHT30.TTF") format('truetype');
+    src:url("./fonts/Shwe Thwe 1 TO 80/U4SHT30.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-30-shwe-thwe-1-to-80 {
     font-family: "U4-Shwe-Theway-30-shwe-thwe-1-to-80";
@@ -1542,7 +1542,7 @@
     font-family:"U1-Angles-01";
     font-style: normal;
     font-weight: 400;
-    src:local('U1 Angles 01'),url("./fonts/U1 Agnles/U1 Agnles 01.TTF") format('truetype');
+    src:url("./fonts/U1 Agnles/U1 Agnles 01.TTF") format('truetype');
 }
 .mmfont-U1-Angles-01 {
     font-family: "U1-Angles-01";
@@ -1552,7 +1552,7 @@
     font-family:"U1-Angles-02";
     font-style: normal;
     font-weight: 400;
-    src:local('U1 Angles 02'),url("./fonts/U1 Agnles/U1 Agnles 02.TTF") format('truetype');
+    src:url("./fonts/U1 Agnles/U1 Agnles 02.TTF") format('truetype');
 }
 .mmfont-U1-Angles-02 {
     font-family: "U1-Angles-02";
@@ -1562,7 +1562,7 @@
     font-family:"U1-Angles-03";
     font-style: normal;
     font-weight: 400;
-    src:local('U1 Angles 03'),url("./fonts/U1 Agnles/U1 Agnles 03.TTF") format('truetype');
+    src:url("./fonts/U1 Agnles/U1 Agnles 03.TTF") format('truetype');
 }
 .mmfont-U1-Angles-03 {
     font-family: "U1-Angles-03";
@@ -1572,7 +1572,7 @@
     font-family:"U1-Angles-04";
     font-style: normal;
     font-weight: 400;
-    src:local('U1 Angles 04'),url("./fonts/U1 Agnles/U1 Agnles 04.TTF") format('truetype');
+    src:url("./fonts/U1 Agnles/U1 Agnles 04.TTF") format('truetype');
 }
 .mmfont-U1-Angles-04 {
     font-family: "U1-Angles-04";
@@ -1582,7 +1582,7 @@
     font-family:"U1-Angles-05";
     font-style: normal;
     font-weight: 400;
-    src:local('U1 Angles 05'),url("./fonts/U1 Agnles/U1 Agnles 05.TTF") format('truetype');
+    src:url("./fonts/U1 Agnles/U1 Agnles 05.TTF") format('truetype');
 }
 .mmfont-U1-Angles-05 {
     font-family: "U1-Angles-05";
@@ -1592,7 +1592,7 @@
     font-family:"U1-Angles-06";
     font-style: normal;
     font-weight: 400;
-    src:local('U1 Angles 06'),url("./fonts/U1 Agnles/U1 Agnles 06.TTF") format('truetype');
+    src:url("./fonts/U1 Agnles/U1 Agnles 06.TTF") format('truetype');
 }
 .mmfont-U1-Angles-06 {
     font-family: "U1-Angles-06";
@@ -1602,7 +1602,7 @@
     font-family:"U1-Angles-07";
     font-style: normal;
     font-weight: 400;
-    src:local('U1 Angles 07'),url("./fonts/U1 Agnles/U1 Agnles 07.TTF") format('truetype');
+    src:url("./fonts/U1 Agnles/U1 Agnles 07.TTF") format('truetype');
 }
 .mmfont-U1-Angles-07 {
     font-family: "U1-Angles-07";
@@ -1612,7 +1612,7 @@
     font-family:"U2-Albums-01";
     font-style: normal;
     font-weight: 400;
-    src:local('U2 Albums 01'),url("./fonts/U2 Albuns/U2 Albuns 01.TTF") format('truetype');
+    src:url("./fonts/U2 Albuns/U2 Albuns 01.TTF") format('truetype');
 }
 .mmfont-U2-Albums-01 {
     font-family: "U2-Albums-01";
@@ -1622,7 +1622,7 @@
     font-family:"U2-Albums-02";
     font-style: normal;
     font-weight: 400;
-    src:local('U2 Albums 02'),url("./fonts/U2 Albuns/U2 Albuns 02.TTF") format('truetype');
+    src:url("./fonts/U2 Albuns/U2 Albuns 02.TTF") format('truetype');
 }
 .mmfont-U2-Albums-02 {
     font-family: "U2-Albums-02";
@@ -1632,7 +1632,7 @@
     font-family:"U2-Albums-03";
     font-style: normal;
     font-weight: 400;
-    src:local('U2 Albums 03'),url("./fonts/U2 Albuns/U2 Albuns 03.TTF") format('truetype');
+    src:url("./fonts/U2 Albuns/U2 Albuns 03.TTF") format('truetype');
 }
 .mmfont-U2-Albums-03 {
     font-family: "U2-Albums-03";
@@ -1642,7 +1642,7 @@
     font-family:"U3-Arts-01";
     font-style: normal;
     font-weight: 400;
-    src:local('U3 Arts 01'),url("./fonts/U3 Arts/U3 Arts 01.TTF") format('truetype');
+    src:url("./fonts/U3 Arts/U3 Arts 01.TTF") format('truetype');
 }
 .mmfont-U3-Arts-01 {
     font-family: "U3-Arts-01";
@@ -1652,7 +1652,7 @@
     font-family:"U3-Arts-02";
     font-style: normal;
     font-weight: 400;
-    src:local('U3 Arts 02'),url("./fonts/U3 Arts/U3 Arts 02.TTF") format('truetype');
+    src:url("./fonts/U3 Arts/U3 Arts 02.TTF") format('truetype');
 }
 .mmfont-U3-Arts-02 {
     font-family: "U3-Arts-02";
@@ -1662,7 +1662,7 @@
     font-family:"U3-Arts-03";
     font-style: normal;
     font-weight: 400;
-    src:local('U3 Arts 03'),url("./fonts/U3 Arts/U3 Arts 03.TTF") format('truetype');
+    src:url("./fonts/U3 Arts/U3 Arts 03.TTF") format('truetype');
 }
 .mmfont-U3-Arts-03 {
     font-family: "U3-Arts-03";
@@ -1672,7 +1672,7 @@
     font-family:"U3-Arts-04";
     font-style: normal;
     font-weight: 400;
-    src:local('U3 Arts 04'),url("./fonts/U3 Arts/U3 Arts 04.TTF") format('truetype');
+    src:url("./fonts/U3 Arts/U3 Arts 04.TTF") format('truetype');
 }
 .mmfont-U3-Arts-04 {
     font-family: "U3-Arts-04";
@@ -1682,7 +1682,7 @@
     font-family:"U3-Arts-05";
     font-style: normal;
     font-weight: 400;
-    src:local('U3 Arts 05'),url("./fonts/U3 Arts/U3 Arts 05.TTF") format('truetype');
+    src:url("./fonts/U3 Arts/U3 Arts 05.TTF") format('truetype');
 }
 .mmfont-U3-Arts-05 {
     font-family: "U3-Arts-05";
@@ -1692,7 +1692,7 @@
     font-family:"U4-Clip-01";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Clip-01'),url("./fonts/U4 123/U4-01.TTF") format('truetype');
+    src:url("./fonts/U4 123/U4-01.TTF") format('truetype');
 }
 .mmfont-U4-Clip-01 {
     font-family: "U4-Clip-01";
@@ -1702,7 +1702,7 @@
     font-family:"U4-Clip-02";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Clip-02'),url("./fonts/U4 123/U4-02.TTF") format('truetype');
+    src:url("./fonts/U4 123/U4-02.TTF") format('truetype');
 }
 .mmfont-U4-Clip-02 {
     font-family: "U4-Clip-02";
@@ -1712,7 +1712,7 @@
     font-family:"U4-Clip-03";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Clip-03'),url("./fonts/U4 123/U4-03.TTF") format('truetype');
+    src:url("./fonts/U4 123/U4-03.TTF") format('truetype');
 }
 .mmfont-U4-Clip-03 {
     font-family: "U4-Clip-03";
@@ -1722,7 +1722,7 @@
     font-family:"U4-Clip-04";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Clip-04'),url("./fonts/U4 123/U4-04.TTF") format('truetype');
+    src:url("./fonts/U4 123/U4-04.TTF") format('truetype');
 }
 .mmfont-U4-Clip-04 {
     font-family: "U4-Clip-04";
@@ -1732,7 +1732,7 @@
     font-family:"U4-Clip-05";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Clip-05'),url("./fonts/U4 123/U4-05.TTF") format('truetype');
+    src:url("./fonts/U4 123/U4-05.TTF") format('truetype');
 }
 .mmfont-U4-Clip-05 {
     font-family: "U4-Clip-05";
@@ -1742,7 +1742,7 @@
     font-family:"U4-Clip-06";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Clip-06'),url("./fonts/U4 123/U4-06.TTF") format('truetype');
+    src:url("./fonts/U4 123/U4-06.TTF") format('truetype');
 }
 .mmfont-U4-Clip-06 {
     font-family: "U4-Clip-06";
@@ -1752,7 +1752,7 @@
     font-family:"U4-Clip-07";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Clip-07'),url("./fonts/U4 123/U4-07.TTF") format('truetype');
+    src:url("./fonts/U4 123/U4-07.TTF") format('truetype');
 }
 .mmfont-U4-Clip-07 {
     font-family: "U4-Clip-07";
@@ -1762,7 +1762,7 @@
     font-family:"U4-Clip-08";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Clip-08'),url("./fonts/U4 123/U4-08.TTF") format('truetype');
+    src:url("./fonts/U4 123/U4-08.TTF") format('truetype');
 }
 .mmfont-U4-Clip-08 {
     font-family: "U4-Clip-08";
@@ -1772,7 +1772,7 @@
     font-family:"U4-Clip-09";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Clip-09'),url("./fonts/U4 123/U4-09.TTF") format('truetype');
+    src:url("./fonts/U4 123/U4-09.TTF") format('truetype');
 }
 .mmfont-U4-Clip-09 {
     font-family: "U4-Clip-09";
@@ -1782,7 +1782,7 @@
     font-family:"U4-Clip-10";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Clip-10'),url("./fonts/U4 123/U4-10.TTF") format('truetype');
+    src:url("./fonts/U4 123/U4-10.TTF") format('truetype');
 }
 .mmfont-U4-Clip-10 {
     font-family: "U4-Clip-10";
@@ -1792,7 +1792,7 @@
     font-family:"U4-Clip-11";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Clip-11'),url("./fonts/U4 123/U4-11.TTF") format('truetype');
+    src:url("./fonts/U4 123/U4-11.TTF") format('truetype');
 }
 .mmfont-U4-Clip-11 {
     font-family: "U4-Clip-11";
@@ -1802,7 +1802,7 @@
     font-family:"U4-Clip-12";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Clip-12'),url("./fonts/U4 123/U4-12.TTF") format('truetype');
+    src:url("./fonts/U4 123/U4-12.TTF") format('truetype');
 }
 .mmfont-U4-Clip-12 {
     font-family: "U4-Clip-12";
@@ -1812,7 +1812,7 @@
     font-family:"U4-Clip-13";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Clip-13'),url("./fonts/U4 123/U4-13.TTF") format('truetype');
+    src:url("./fonts/U4 123/U4-13.TTF") format('truetype');
 }
 .mmfont-U4-Clip-13 {
     font-family: "U4-Clip-13";
@@ -1822,7 +1822,7 @@
     font-family:"U4-Clip-14";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Clip-14'),url("./fonts/U4 123/U4-14.TTF") format('truetype');
+    src:url("./fonts/U4 123/U4-14.TTF") format('truetype');
 }
 .mmfont-U4-Clip-14 {
     font-family: "U4-Clip-14";
@@ -1832,7 +1832,7 @@
     font-family:"U4-Clip-15";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Clip-15'),url("./fonts/U4 123/U4-15.TTF") format('truetype');
+    src:url("./fonts/U4 123/U4-15.TTF") format('truetype');
 }
 .mmfont-U4-Clip-15 {
     font-family: "U4-Clip-15";
@@ -1842,7 +1842,7 @@
     font-family:"U4-Clip-16";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Clip-16'),url("./fonts/U4 123/U4-16.TTF") format('truetype');
+    src:url("./fonts/U4 123/U4-16.TTF") format('truetype');
 }
 .mmfont-U4-Clip-16 {
     font-family: "U4-Clip-16";
@@ -1852,7 +1852,7 @@
     font-family:"U4-Clip-17";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Clip-17'),url("./fonts/U4 123/U4-17.TTF") format('truetype');
+    src:url("./fonts/U4 123/U4-17.TTF") format('truetype');
 }
 .mmfont-U4-Clip-17 {
     font-family: "U4-Clip-17";
@@ -1862,7 +1862,7 @@
     font-family:"U4-Clip-18";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Clip-18'),url("./fonts/U4 123/U4-18.TTF") format('truetype');
+    src:url("./fonts/U4 123/U4-18.TTF") format('truetype');
 }
 .mmfont-U4-Clip-18 {
     font-family: "U4-Clip-18";
@@ -1872,7 +1872,7 @@
     font-family:"U4-ABC-001-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 001'),url("./fonts/U4 ABC/U4ABC001.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC001.TTF") format('truetype');
 }
 .mmfont-U4-ABC-001-u4-abc {
     font-family: "U4-ABC-001-u4-abc";
@@ -1882,7 +1882,7 @@
     font-family:"U4-ABC-002-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 002'),url("./fonts/U4 ABC/U4ABC002.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC002.TTF") format('truetype');
 }
 .mmfont-U4-ABC-002-u4-abc {
     font-family: "U4-ABC-002-u4-abc";
@@ -1892,7 +1892,7 @@
     font-family:"U4-ABC-003-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 003'),url("./fonts/U4 ABC/U4ABC003.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC003.TTF") format('truetype');
 }
 .mmfont-U4-ABC-003-u4-abc {
     font-family: "U4-ABC-003-u4-abc";
@@ -1902,7 +1902,7 @@
     font-family:"U4-ABC-004-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 004'),url("./fonts/U4 ABC/U4ABC004.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC004.TTF") format('truetype');
 }
 .mmfont-U4-ABC-004-u4-abc {
     font-family: "U4-ABC-004-u4-abc";
@@ -1912,7 +1912,7 @@
     font-family:"U4-ABC-005-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 005'),url("./fonts/U4 ABC/U4ABC005.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC005.TTF") format('truetype');
 }
 .mmfont-U4-ABC-005-u4-abc {
     font-family: "U4-ABC-005-u4-abc";
@@ -1922,7 +1922,7 @@
     font-family:"U4-ABC-006-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 006'),url("./fonts/U4 ABC/U4ABC006.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC006.TTF") format('truetype');
 }
 .mmfont-U4-ABC-006-u4-abc {
     font-family: "U4-ABC-006-u4-abc";
@@ -1932,7 +1932,7 @@
     font-family:"U4-ABC-007-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 007'),url("./fonts/U4 ABC/U4ABC007.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC007.TTF") format('truetype');
 }
 .mmfont-U4-ABC-007-u4-abc {
     font-family: "U4-ABC-007-u4-abc";
@@ -1942,7 +1942,7 @@
     font-family:"U4-ABC-008-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 008'),url("./fonts/U4 ABC/U4ABC008.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC008.TTF") format('truetype');
 }
 .mmfont-U4-ABC-008-u4-abc {
     font-family: "U4-ABC-008-u4-abc";
@@ -1952,7 +1952,7 @@
     font-family:"U4-ABC-009-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 009'),url("./fonts/U4 ABC/U4ABC009.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC009.TTF") format('truetype');
 }
 .mmfont-U4-ABC-009-u4-abc {
     font-family: "U4-ABC-009-u4-abc";
@@ -1962,7 +1962,7 @@
     font-family:"U4-ABC-010-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 010'),url("./fonts/U4 ABC/U4ABC010.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC010.TTF") format('truetype');
 }
 .mmfont-U4-ABC-010-u4-abc {
     font-family: "U4-ABC-010-u4-abc";
@@ -1972,7 +1972,7 @@
     font-family:"U4-ABC-011-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 011'),url("./fonts/U4 ABC/U4ABC011.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC011.TTF") format('truetype');
 }
 .mmfont-U4-ABC-011-u4-abc {
     font-family: "U4-ABC-011-u4-abc";
@@ -1982,7 +1982,7 @@
     font-family:"U4-ABC-012-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 012'),url("./fonts/U4 ABC/U4ABC012.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC012.TTF") format('truetype');
 }
 .mmfont-U4-ABC-012-u4-abc {
     font-family: "U4-ABC-012-u4-abc";
@@ -1992,7 +1992,7 @@
     font-family:"U4-ABC-013-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 013'),url("./fonts/U4 ABC/U4ABC013.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC013.TTF") format('truetype');
 }
 .mmfont-U4-ABC-013-u4-abc {
     font-family: "U4-ABC-013-u4-abc";
@@ -2002,7 +2002,7 @@
     font-family:"U4-ABC-014-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 014'),url("./fonts/U4 ABC/U4ABC014.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC014.TTF") format('truetype');
 }
 .mmfont-U4-ABC-014-u4-abc {
     font-family: "U4-ABC-014-u4-abc";
@@ -2012,7 +2012,7 @@
     font-family:"U4-ABC-015-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 015'),url("./fonts/U4 ABC/U4ABC015.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC015.TTF") format('truetype');
 }
 .mmfont-U4-ABC-015-u4-abc {
     font-family: "U4-ABC-015-u4-abc";
@@ -2022,7 +2022,7 @@
     font-family:"U4-ABC-016-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 016'),url("./fonts/U4 ABC/U4ABC016.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC016.TTF") format('truetype');
 }
 .mmfont-U4-ABC-016-u4-abc {
     font-family: "U4-ABC-016-u4-abc";
@@ -2032,7 +2032,7 @@
     font-family:"U4-ABC-017-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 017'),url("./fonts/U4 ABC/U4ABC017.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC017.TTF") format('truetype');
 }
 .mmfont-U4-ABC-017-u4-abc {
     font-family: "U4-ABC-017-u4-abc";
@@ -2042,7 +2042,7 @@
     font-family:"U4-ABC-018-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 018'),url("./fonts/U4 ABC/U4ABC018.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC018.TTF") format('truetype');
 }
 .mmfont-U4-ABC-018-u4-abc {
     font-family: "U4-ABC-018-u4-abc";
@@ -2052,7 +2052,7 @@
     font-family:"U4-ABC-019-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 019'),url("./fonts/U4 ABC/U4ABC019.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC019.TTF") format('truetype');
 }
 .mmfont-U4-ABC-019-u4-abc {
     font-family: "U4-ABC-019-u4-abc";
@@ -2062,7 +2062,7 @@
     font-family:"U4-ABC-020-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 020'),url("./fonts/U4 ABC/U4ABC020.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC020.TTF") format('truetype');
 }
 .mmfont-U4-ABC-020-u4-abc {
     font-family: "U4-ABC-020-u4-abc";
@@ -2072,7 +2072,7 @@
     font-family:"U4-ABC-021-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 021'),url("./fonts/U4 ABC/U4ABC021.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC021.TTF") format('truetype');
 }
 .mmfont-U4-ABC-021-u4-abc {
     font-family: "U4-ABC-021-u4-abc";
@@ -2082,7 +2082,7 @@
     font-family:"U4-ABC-022-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 022'),url("./fonts/U4 ABC/U4ABC022.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC022.TTF") format('truetype');
 }
 .mmfont-U4-ABC-022-u4-abc {
     font-family: "U4-ABC-022-u4-abc";
@@ -2092,7 +2092,7 @@
     font-family:"U4-ABC-023-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 023'),url("./fonts/U4 ABC/U4ABC023.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC023.TTF") format('truetype');
 }
 .mmfont-U4-ABC-023-u4-abc {
     font-family: "U4-ABC-023-u4-abc";
@@ -2102,7 +2102,7 @@
     font-family:"U4-ABC-024-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 024'),url("./fonts/U4 ABC/U4ABC024.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC024.TTF") format('truetype');
 }
 .mmfont-U4-ABC-024-u4-abc {
     font-family: "U4-ABC-024-u4-abc";
@@ -2112,7 +2112,7 @@
     font-family:"U4-ABC-025-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 025'),url("./fonts/U4 ABC/U4ABC025.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC025.TTF") format('truetype');
 }
 .mmfont-U4-ABC-025-u4-abc {
     font-family: "U4-ABC-025-u4-abc";
@@ -2122,7 +2122,7 @@
     font-family:"U4-ABC-026-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 026'),url("./fonts/U4 ABC/U4ABC026.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC026.TTF") format('truetype');
 }
 .mmfont-U4-ABC-026-u4-abc {
     font-family: "U4-ABC-026-u4-abc";
@@ -2132,7 +2132,7 @@
     font-family:"U4-ABC-027-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 027'),url("./fonts/U4 ABC/U4ABC027.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC027.TTF") format('truetype');
 }
 .mmfont-U4-ABC-027-u4-abc {
     font-family: "U4-ABC-027-u4-abc";
@@ -2142,7 +2142,7 @@
     font-family:"U4-ABC-028-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 028'),url("./fonts/U4 ABC/U4ABC028.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC028.TTF") format('truetype');
 }
 .mmfont-U4-ABC-028-u4-abc {
     font-family: "U4-ABC-028-u4-abc";
@@ -2152,7 +2152,7 @@
     font-family:"U4-ABC-029-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 029'),url("./fonts/U4 ABC/U4ABC029.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC029.TTF") format('truetype');
 }
 .mmfont-U4-ABC-029-u4-abc {
     font-family: "U4-ABC-029-u4-abc";
@@ -2162,7 +2162,7 @@
     font-family:"U4-ABC-030-u4-abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 030'),url("./fonts/U4 ABC/U4ABC030.TTF") format('truetype');
+    src:url("./fonts/U4 ABC/U4ABC030.TTF") format('truetype');
 }
 .mmfont-U4-ABC-030-u4-abc {
     font-family: "U4-ABC-030-u4-abc";
@@ -2172,7 +2172,7 @@
     font-family:"9of1";
     font-style: normal;
     font-weight: 400;
-    src:local('9of1 U4 Computer Group.'),url("./fonts/U4 Cartoons/9OF1UCG_.TTF") format('truetype');
+    src:url("./fonts/U4 Cartoons/9OF1UCG_.TTF") format('truetype');
 }
 .mmfont-9of1 {
     font-family: "9of1";
@@ -2182,7 +2182,7 @@
     font-family:"9of2";
     font-style: normal;
     font-weight: 400;
-    src:local('9of2 U4 Computer Group.'),url("./fonts/U4 Cartoons/9OF2UCG_.TTF") format('truetype');
+    src:url("./fonts/U4 Cartoons/9OF2UCG_.TTF") format('truetype');
 }
 .mmfont-9of2 {
     font-family: "9of2";
@@ -2192,7 +2192,7 @@
     font-family:"9of3";
     font-style: normal;
     font-weight: 400;
-    src:local('9of3 U4 Computer Group.'),url("./fonts/U4 Cartoons/9OF3UCG_.TTF") format('truetype');
+    src:url("./fonts/U4 Cartoons/9OF3UCG_.TTF") format('truetype');
 }
 .mmfont-9of3 {
     font-family: "9of3";
@@ -2202,7 +2202,7 @@
     font-family:"9of4";
     font-style: normal;
     font-weight: 400;
-    src:local('9of4 U4 Computer Group.'),url("./fonts/U4 Cartoons/9OF4UCG_.TTF") format('truetype');
+    src:url("./fonts/U4 Cartoons/9OF4UCG_.TTF") format('truetype');
 }
 .mmfont-9of4 {
     font-family: "9of4";
@@ -2212,7 +2212,7 @@
     font-family:"9of5";
     font-style: normal;
     font-weight: 400;
-    src:local('9of5 U4 Computer Group.'),url("./fonts/U4 Cartoons/9OF5UCG_.TTF") format('truetype');
+    src:url("./fonts/U4 Cartoons/9OF5UCG_.TTF") format('truetype');
 }
 .mmfont-9of5 {
     font-family: "9of5";
@@ -2222,7 +2222,7 @@
     font-family:"9of6";
     font-style: normal;
     font-weight: 400;
-    src:local('9of6 U4 Computer Group.'),url("./fonts/U4 Cartoons/9OF6UCG_.TTF") format('truetype');
+    src:url("./fonts/U4 Cartoons/9OF6UCG_.TTF") format('truetype');
 }
 .mmfont-9of6 {
     font-family: "9of6";
@@ -2232,7 +2232,7 @@
     font-family:"9of7";
     font-style: normal;
     font-weight: 400;
-    src:local('9of7 U4 Computer Group.'),url("./fonts/U4 Cartoons/9OF7UCG_.TTF") format('truetype');
+    src:url("./fonts/U4 Cartoons/9OF7UCG_.TTF") format('truetype');
 }
 .mmfont-9of7 {
     font-family: "9of7";
@@ -2242,7 +2242,7 @@
     font-family:"9of8";
     font-style: normal;
     font-weight: 400;
-    src:local('9of8 U4 Computer Group.'),url("./fonts/U4 Cartoons/9OF8UCG_.TTF") format('truetype');
+    src:url("./fonts/U4 Cartoons/9OF8UCG_.TTF") format('truetype');
 }
 .mmfont-9of8 {
     font-family: "9of8";
@@ -2252,7 +2252,7 @@
     font-family:"9of9";
     font-style: normal;
     font-weight: 400;
-    src:local('9of9 U4 Computer Group.'),url("./fonts/U4 Cartoons/9OF9UCG_.TTF") format('truetype');
+    src:url("./fonts/U4 Cartoons/9OF9UCG_.TTF") format('truetype');
 }
 .mmfont-9of9 {
     font-family: "9of9";
@@ -2262,7 +2262,7 @@
     font-family:"U4-AhLone";
     font-style: normal;
     font-weight: 400;
-    src:local('_U4 AhLone'),url("./fonts/U4 City/U4Ahlone.ttf") format('truetype');
+    src:url("./fonts/U4 City/U4Ahlone.ttf") format('truetype');
 }
 .mmfont-U4-AhLone {
     font-family: "U4-AhLone";
@@ -2272,7 +2272,7 @@
     font-family:"U4-BaHan";
     font-style: normal;
     font-weight: 400;
-    src:local('_U4 BaHan'),url("./fonts/U4 City/U4Bahan.ttf") format('truetype');
+    src:url("./fonts/U4 City/U4Bahan.ttf") format('truetype');
 }
 .mmfont-U4-BaHan {
     font-family: "U4-BaHan";
@@ -2282,7 +2282,7 @@
     font-family:"U4-BoTaTaung";
     font-style: normal;
     font-weight: 400;
-    src:local('_U4 BoTaTaung'),url("./fonts/U4 City/U4Botataung.ttf") format('truetype');
+    src:url("./fonts/U4 City/U4Botataung.ttf") format('truetype');
 }
 .mmfont-U4-BoTaTaung {
     font-family: "U4-BoTaTaung";
@@ -2292,7 +2292,7 @@
     font-family:"U4-DagonMyoThit";
     font-style: normal;
     font-weight: 400;
-    src:local('_U4 DagonMyoThit'),url("./fonts/U4 City/U4Dagonmyothit.ttf") format('truetype');
+    src:url("./fonts/U4 City/U4Dagonmyothit.ttf") format('truetype');
 }
 .mmfont-U4-DagonMyoThit {
     font-family: "U4-DagonMyoThit";
@@ -2302,7 +2302,7 @@
     font-family:"U4-KaMarYut";
     font-style: normal;
     font-weight: 400;
-    src:local('_U4 KaMarYut'),url("./fonts/U4 City/U4Kamaryut.ttf") format('truetype');
+    src:url("./fonts/U4 City/U4Kamaryut.ttf") format('truetype');
 }
 .mmfont-U4-KaMarYut {
     font-family: "U4-KaMarYut";
@@ -2312,7 +2312,7 @@
     font-family:"U4-LanMaDaw";
     font-style: normal;
     font-weight: 400;
-    src:local('_U4 LanMaDaw'),url("./fonts/U4 City/U4Lanmadaw.ttf") format('truetype');
+    src:url("./fonts/U4 City/U4Lanmadaw.ttf") format('truetype');
 }
 .mmfont-U4-LanMaDaw {
     font-family: "U4-LanMaDaw";
@@ -2322,7 +2322,7 @@
     font-family:"U4-LaThar";
     font-style: normal;
     font-weight: 400;
-    src:local('_U4 LaThar'),url("./fonts/U4 City/U4Lathar.ttf") format('truetype');
+    src:url("./fonts/U4 City/U4Lathar.ttf") format('truetype');
 }
 .mmfont-U4-LaThar {
     font-family: "U4-LaThar";
@@ -2332,7 +2332,7 @@
     font-family:"U4-MinGaLarDon";
     font-style: normal;
     font-weight: 400;
-    src:local('_U4 MinGaLarDon'),url("./fonts/U4 City/U4Mingalardon.ttf") format('truetype');
+    src:url("./fonts/U4 City/U4Mingalardon.ttf") format('truetype');
 }
 .mmfont-U4-MinGaLarDon {
     font-family: "U4-MinGaLarDon";
@@ -2342,7 +2342,7 @@
     font-family:"U4-PaZunDaung";
     font-style: normal;
     font-weight: 400;
-    src:local('_U4 PaZunDaung'),url("./fonts/U4 City/U4Pazundaung.ttf") format('truetype');
+    src:url("./fonts/U4 City/U4Pazundaung.ttf") format('truetype');
 }
 .mmfont-U4-PaZunDaung {
     font-family: "U4-PaZunDaung";
@@ -2352,7 +2352,7 @@
     font-family:"U4-ThaKeTa";
     font-style: normal;
     font-weight: 400;
-    src:local('_U4 ThaKeTa'),url("./fonts/U4 City/U4Thaketa.ttf") format('truetype');
+    src:url("./fonts/U4 City/U4Thaketa.ttf") format('truetype');
 }
 .mmfont-U4-ThaKeTa {
     font-family: "U4-ThaKeTa";
@@ -2362,7 +2362,7 @@
     font-family:"U4-Present-001";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Present 001'),url("./fonts/U4 Present/u4pre001.TTF") format('truetype');
+    src:url("./fonts/U4 Present/u4pre001.TTF") format('truetype');
 }
 .mmfont-U4-Present-001 {
     font-family: "U4-Present-001";
@@ -2372,7 +2372,7 @@
     font-family:"U4-Present-002";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Present 002'),url("./fonts/U4 Present/u4pre002.TTF") format('truetype');
+    src:url("./fonts/U4 Present/u4pre002.TTF") format('truetype');
 }
 .mmfont-U4-Present-002 {
     font-family: "U4-Present-002";
@@ -2382,7 +2382,7 @@
     font-family:"U4-Present-003";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Present 003'),url("./fonts/U4 Present/u4pre003.TTF") format('truetype');
+    src:url("./fonts/U4 Present/u4pre003.TTF") format('truetype');
 }
 .mmfont-U4-Present-003 {
     font-family: "U4-Present-003";
@@ -2392,7 +2392,7 @@
     font-family:"U4-Present-004";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Present 004'),url("./fonts/U4 Present/u4pre004.TTF") format('truetype');
+    src:url("./fonts/U4 Present/u4pre004.TTF") format('truetype');
 }
 .mmfont-U4-Present-004 {
     font-family: "U4-Present-004";
@@ -2402,7 +2402,7 @@
     font-family:"U4-Present-005";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Present 005'),url("./fonts/U4 Present/u4pre005.TTF") format('truetype');
+    src:url("./fonts/U4 Present/u4pre005.TTF") format('truetype');
 }
 .mmfont-U4-Present-005 {
     font-family: "U4-Present-005";
@@ -2412,7 +2412,7 @@
     font-family:"U4-Present-006";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Present 006'),url("./fonts/U4 Present/u4pre006.TTF") format('truetype');
+    src:url("./fonts/U4 Present/u4pre006.TTF") format('truetype');
 }
 .mmfont-U4-Present-006 {
     font-family: "U4-Present-006";
@@ -2422,7 +2422,7 @@
     font-family:"U4-Present-007";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Present 007'),url("./fonts/U4 Present/u4pre007.TTF") format('truetype');
+    src:url("./fonts/U4 Present/u4pre007.TTF") format('truetype');
 }
 .mmfont-U4-Present-007 {
     font-family: "U4-Present-007";
@@ -2432,7 +2432,7 @@
     font-family:"U4-Present-008";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Present 008 1'),url("./fonts/U4 Present/u4pre008.TTF") format('truetype');
+    src:url("./fonts/U4 Present/u4pre008.TTF") format('truetype');
 }
 .mmfont-U4-Present-008 {
     font-family: "U4-Present-008";
@@ -2442,7 +2442,7 @@
     font-family:"U4-Present-009";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Present 009'),url("./fonts/U4 Present/u4pre009.TTF") format('truetype');
+    src:url("./fonts/U4 Present/u4pre009.TTF") format('truetype');
 }
 .mmfont-U4-Present-009 {
     font-family: "U4-Present-009";
@@ -2452,7 +2452,7 @@
     font-family:"U4-Present-010";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Present 010'),url("./fonts/U4 Present/u4pre010.TTF") format('truetype');
+    src:url("./fonts/U4 Present/u4pre010.TTF") format('truetype');
 }
 .mmfont-U4-Present-010 {
     font-family: "U4-Present-010";
@@ -2462,7 +2462,7 @@
     font-family:"U4-Religion-01";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Religion 01'),url("./fonts/U4 Religion/U4 Religion 01.TTF") format('truetype');
+    src:url("./fonts/U4 Religion/U4 Religion 01.TTF") format('truetype');
 }
 .mmfont-U4-Religion-01 {
     font-family: "U4-Religion-01";
@@ -2472,7 +2472,7 @@
     font-family:"U4-Religion-02";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Religion 02'),url("./fonts/U4 Religion/U4 Religion 02.TTF") format('truetype');
+    src:url("./fonts/U4 Religion/U4 Religion 02.TTF") format('truetype');
 }
 .mmfont-U4-Religion-02 {
     font-family: "U4-Religion-02";
@@ -2482,7 +2482,7 @@
     font-family:"U4-Religion-03";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Religion 03'),url("./fonts/U4 Religion/U4 Religion 03.TTF") format('truetype');
+    src:url("./fonts/U4 Religion/U4 Religion 03.TTF") format('truetype');
 }
 .mmfont-U4-Religion-03 {
     font-family: "U4-Religion-03";
@@ -2492,7 +2492,7 @@
     font-family:"U4-Religion-04";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Religion 04'),url("./fonts/U4 Religion/U4 Religion 04.TTF") format('truetype');
+    src:url("./fonts/U4 Religion/U4 Religion 04.TTF") format('truetype');
 }
 .mmfont-U4-Religion-04 {
     font-family: "U4-Religion-04";
@@ -2502,7 +2502,7 @@
     font-family:"U4-Shwe-Theway-1-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 1'),url("./fonts/U4 Shwe Thway/U4SHT001.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT001.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-1-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-1-u4-shwe-thway";
@@ -2512,7 +2512,7 @@
     font-family:"U4-Shwe-Theway-2-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 2'),url("./fonts/U4 Shwe Thway/U4SHT002.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT002.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-2-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-2-u4-shwe-thway";
@@ -2522,7 +2522,7 @@
     font-family:"U4-Shwe-Theway-3-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 3'),url("./fonts/U4 Shwe Thway/U4SHT003.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT003.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-3-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-3-u4-shwe-thway";
@@ -2532,7 +2532,7 @@
     font-family:"U4-Shwe-Theway-4-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 4'),url("./fonts/U4 Shwe Thway/U4SHT004.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT004.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-4-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-4-u4-shwe-thway";
@@ -2542,7 +2542,7 @@
     font-family:"U4-Shwe-Theway-5-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 5'),url("./fonts/U4 Shwe Thway/U4SHT005.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT005.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-5-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-5-u4-shwe-thway";
@@ -2552,7 +2552,7 @@
     font-family:"U4-Shwe-Theway-6-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 6'),url("./fonts/U4 Shwe Thway/U4SHT006.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT006.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-6-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-6-u4-shwe-thway";
@@ -2562,7 +2562,7 @@
     font-family:"U4-Shwe-Theway-7-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 7'),url("./fonts/U4 Shwe Thway/U4SHT007.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT007.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-7-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-7-u4-shwe-thway";
@@ -2572,7 +2572,7 @@
     font-family:"U4-Shwe-Theway-8-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 8'),url("./fonts/U4 Shwe Thway/U4SHT008.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT008.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-8-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-8-u4-shwe-thway";
@@ -2582,7 +2582,7 @@
     font-family:"U4-Shwe-Theway-9-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 9'),url("./fonts/U4 Shwe Thway/U4SHT009.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT009.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-9-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-9-u4-shwe-thway";
@@ -2592,7 +2592,7 @@
     font-family:"U4-Shwe-Theway-10-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 10'),url("./fonts/U4 Shwe Thway/U4SHT010.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT010.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-10-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-10-u4-shwe-thway";
@@ -2602,7 +2602,7 @@
     font-family:"U4-Shwe-Theway-11-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 11'),url("./fonts/U4 Shwe Thway/U4SHT011.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT011.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-11-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-11-u4-shwe-thway";
@@ -2612,7 +2612,7 @@
     font-family:"U4-Shwe-Theway-12-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 12'),url("./fonts/U4 Shwe Thway/U4SHT12.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT12.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-12-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-12-u4-shwe-thway";
@@ -2622,7 +2622,7 @@
     font-family:"U4-Shwe-Theway-13-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 13'),url("./fonts/U4 Shwe Thway/U4SHT13.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT13.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-13-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-13-u4-shwe-thway";
@@ -2632,7 +2632,7 @@
     font-family:"U4-Shwe-Theway-14-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 14'),url("./fonts/U4 Shwe Thway/U4SHT14.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT14.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-14-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-14-u4-shwe-thway";
@@ -2642,7 +2642,7 @@
     font-family:"U4-Shwe-Theway-15-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 15'),url("./fonts/U4 Shwe Thway/U4SHT15.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT15.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-15-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-15-u4-shwe-thway";
@@ -2652,7 +2652,7 @@
     font-family:"U4-Shwe-Theway-16-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 16'),url("./fonts/U4 Shwe Thway/U4SHT16.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT16.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-16-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-16-u4-shwe-thway";
@@ -2662,7 +2662,7 @@
     font-family:"U4-Shwe-Theway-17-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 17'),url("./fonts/U4 Shwe Thway/U4SHT17.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT17.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-17-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-17-u4-shwe-thway";
@@ -2672,7 +2672,7 @@
     font-family:"U4-Shwe-Theway-18-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 18'),url("./fonts/U4 Shwe Thway/U4SHT18.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT18.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-18-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-18-u4-shwe-thway";
@@ -2682,7 +2682,7 @@
     font-family:"U4-Shwe-Theway-19-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 19'),url("./fonts/U4 Shwe Thway/U4SHT19.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT19.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-19-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-19-u4-shwe-thway";
@@ -2692,7 +2692,7 @@
     font-family:"U4-Shwe-Theway-20-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 20'),url("./fonts/U4 Shwe Thway/U4SHT20.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT20.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-20-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-20-u4-shwe-thway";
@@ -2702,7 +2702,7 @@
     font-family:"U4-Shwe-Theway-21-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 21'),url("./fonts/U4 Shwe Thway/U4SHT21.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT21.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-21-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-21-u4-shwe-thway";
@@ -2712,7 +2712,7 @@
     font-family:"U4-Shwe-Theway-22-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 22'),url("./fonts/U4 Shwe Thway/U4SHT22.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT22.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-22-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-22-u4-shwe-thway";
@@ -2722,7 +2722,7 @@
     font-family:"U4-Shwe-Theway-23-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 23'),url("./fonts/U4 Shwe Thway/U4SHT23.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT23.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-23-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-23-u4-shwe-thway";
@@ -2732,7 +2732,7 @@
     font-family:"U4-Shwe-Theway-24-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 24'),url("./fonts/U4 Shwe Thway/U4SHT24.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT24.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-24-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-24-u4-shwe-thway";
@@ -2742,7 +2742,7 @@
     font-family:"U4-Shwe-Theway-25-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 25'),url("./fonts/U4 Shwe Thway/U4SHT25.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT25.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-25-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-25-u4-shwe-thway";
@@ -2752,7 +2752,7 @@
     font-family:"U4-Shwe-Theway-26-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 26'),url("./fonts/U4 Shwe Thway/U4SHT26.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT26.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-26-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-26-u4-shwe-thway";
@@ -2762,7 +2762,7 @@
     font-family:"U4-Shwe-Theway-27-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 27'),url("./fonts/U4 Shwe Thway/U4SHT27.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT27.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-27-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-27-u4-shwe-thway";
@@ -2772,7 +2772,7 @@
     font-family:"U4-Shwe-Theway-28-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 28'),url("./fonts/U4 Shwe Thway/U4SHT28.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT28.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-28-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-28-u4-shwe-thway";
@@ -2782,7 +2782,7 @@
     font-family:"U4-Shwe-Theway-29-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 29'),url("./fonts/U4 Shwe Thway/U4SHT29.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT29.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-29-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-29-u4-shwe-thway";
@@ -2792,7 +2792,7 @@
     font-family:"U4-Shwe-Theway-30-u4-shwe-thway";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 Shwe Theway 30'),url("./fonts/U4 Shwe Thway/U4SHT30.TTF") format('truetype');
+    src:url("./fonts/U4 Shwe Thway/U4SHT30.TTF") format('truetype');
 }
 .mmfont-U4-Shwe-Theway-30-u4-shwe-thway {
     font-family: "U4-Shwe-Theway-30-u4-shwe-thway";
@@ -2802,7 +2802,7 @@
     font-family:"U4-ABC-001-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 001'),url("./fonts/U4ABC/U4ABC001.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC001.TTF") format('truetype');
 }
 .mmfont-U4-ABC-001-u4abc {
     font-family: "U4-ABC-001-u4abc";
@@ -2812,7 +2812,7 @@
     font-family:"U4-ABC-002-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 002'),url("./fonts/U4ABC/U4ABC002.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC002.TTF") format('truetype');
 }
 .mmfont-U4-ABC-002-u4abc {
     font-family: "U4-ABC-002-u4abc";
@@ -2822,7 +2822,7 @@
     font-family:"U4-ABC-003-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 003'),url("./fonts/U4ABC/U4ABC003.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC003.TTF") format('truetype');
 }
 .mmfont-U4-ABC-003-u4abc {
     font-family: "U4-ABC-003-u4abc";
@@ -2832,7 +2832,7 @@
     font-family:"U4-ABC-004-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 004'),url("./fonts/U4ABC/U4ABC004.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC004.TTF") format('truetype');
 }
 .mmfont-U4-ABC-004-u4abc {
     font-family: "U4-ABC-004-u4abc";
@@ -2842,7 +2842,7 @@
     font-family:"U4-ABC-005-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 005'),url("./fonts/U4ABC/U4ABC005.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC005.TTF") format('truetype');
 }
 .mmfont-U4-ABC-005-u4abc {
     font-family: "U4-ABC-005-u4abc";
@@ -2852,7 +2852,7 @@
     font-family:"U4-ABC-006-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 006'),url("./fonts/U4ABC/U4ABC006.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC006.TTF") format('truetype');
 }
 .mmfont-U4-ABC-006-u4abc {
     font-family: "U4-ABC-006-u4abc";
@@ -2862,7 +2862,7 @@
     font-family:"U4-ABC-007-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 007'),url("./fonts/U4ABC/U4ABC007.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC007.TTF") format('truetype');
 }
 .mmfont-U4-ABC-007-u4abc {
     font-family: "U4-ABC-007-u4abc";
@@ -2872,7 +2872,7 @@
     font-family:"U4-ABC-008-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 008'),url("./fonts/U4ABC/U4ABC008.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC008.TTF") format('truetype');
 }
 .mmfont-U4-ABC-008-u4abc {
     font-family: "U4-ABC-008-u4abc";
@@ -2882,7 +2882,7 @@
     font-family:"U4-ABC-009-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 009'),url("./fonts/U4ABC/U4ABC009.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC009.TTF") format('truetype');
 }
 .mmfont-U4-ABC-009-u4abc {
     font-family: "U4-ABC-009-u4abc";
@@ -2892,7 +2892,7 @@
     font-family:"U4-ABC-010-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 010'),url("./fonts/U4ABC/U4ABC010.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC010.TTF") format('truetype');
 }
 .mmfont-U4-ABC-010-u4abc {
     font-family: "U4-ABC-010-u4abc";
@@ -2902,7 +2902,7 @@
     font-family:"U4-ABC-011-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 011'),url("./fonts/U4ABC/U4ABC011.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC011.TTF") format('truetype');
 }
 .mmfont-U4-ABC-011-u4abc {
     font-family: "U4-ABC-011-u4abc";
@@ -2912,7 +2912,7 @@
     font-family:"U4-ABC-012-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 012'),url("./fonts/U4ABC/U4ABC012.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC012.TTF") format('truetype');
 }
 .mmfont-U4-ABC-012-u4abc {
     font-family: "U4-ABC-012-u4abc";
@@ -2922,7 +2922,7 @@
     font-family:"U4-ABC-013-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 013'),url("./fonts/U4ABC/U4ABC013.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC013.TTF") format('truetype');
 }
 .mmfont-U4-ABC-013-u4abc {
     font-family: "U4-ABC-013-u4abc";
@@ -2932,7 +2932,7 @@
     font-family:"U4-ABC-014-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 014'),url("./fonts/U4ABC/U4ABC014.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC014.TTF") format('truetype');
 }
 .mmfont-U4-ABC-014-u4abc {
     font-family: "U4-ABC-014-u4abc";
@@ -2942,7 +2942,7 @@
     font-family:"U4-ABC-015-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 015'),url("./fonts/U4ABC/U4ABC015.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC015.TTF") format('truetype');
 }
 .mmfont-U4-ABC-015-u4abc {
     font-family: "U4-ABC-015-u4abc";
@@ -2952,7 +2952,7 @@
     font-family:"U4-ABC-016-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 016'),url("./fonts/U4ABC/U4ABC016.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC016.TTF") format('truetype');
 }
 .mmfont-U4-ABC-016-u4abc {
     font-family: "U4-ABC-016-u4abc";
@@ -2962,7 +2962,7 @@
     font-family:"U4-ABC-017-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 017'),url("./fonts/U4ABC/U4ABC017.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC017.TTF") format('truetype');
 }
 .mmfont-U4-ABC-017-u4abc {
     font-family: "U4-ABC-017-u4abc";
@@ -2972,7 +2972,7 @@
     font-family:"U4-ABC-018-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 018'),url("./fonts/U4ABC/U4ABC018.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC018.TTF") format('truetype');
 }
 .mmfont-U4-ABC-018-u4abc {
     font-family: "U4-ABC-018-u4abc";
@@ -2982,7 +2982,7 @@
     font-family:"U4-ABC-019-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 019'),url("./fonts/U4ABC/U4ABC019.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC019.TTF") format('truetype');
 }
 .mmfont-U4-ABC-019-u4abc {
     font-family: "U4-ABC-019-u4abc";
@@ -2992,7 +2992,7 @@
     font-family:"U4-ABC-020-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 020'),url("./fonts/U4ABC/U4ABC020.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC020.TTF") format('truetype');
 }
 .mmfont-U4-ABC-020-u4abc {
     font-family: "U4-ABC-020-u4abc";
@@ -3002,7 +3002,7 @@
     font-family:"U4-ABC-021-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 021'),url("./fonts/U4ABC/U4ABC021.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC021.TTF") format('truetype');
 }
 .mmfont-U4-ABC-021-u4abc {
     font-family: "U4-ABC-021-u4abc";
@@ -3012,7 +3012,7 @@
     font-family:"U4-ABC-022-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 022'),url("./fonts/U4ABC/U4ABC022.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC022.TTF") format('truetype');
 }
 .mmfont-U4-ABC-022-u4abc {
     font-family: "U4-ABC-022-u4abc";
@@ -3022,7 +3022,7 @@
     font-family:"U4-ABC-023-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 023'),url("./fonts/U4ABC/U4ABC023.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC023.TTF") format('truetype');
 }
 .mmfont-U4-ABC-023-u4abc {
     font-family: "U4-ABC-023-u4abc";
@@ -3032,7 +3032,7 @@
     font-family:"U4-ABC-024-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 024'),url("./fonts/U4ABC/U4ABC024.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC024.TTF") format('truetype');
 }
 .mmfont-U4-ABC-024-u4abc {
     font-family: "U4-ABC-024-u4abc";
@@ -3042,7 +3042,7 @@
     font-family:"U4-ABC-025-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 025'),url("./fonts/U4ABC/U4ABC025.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC025.TTF") format('truetype');
 }
 .mmfont-U4-ABC-025-u4abc {
     font-family: "U4-ABC-025-u4abc";
@@ -3052,7 +3052,7 @@
     font-family:"U4-ABC-026-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 026'),url("./fonts/U4ABC/U4ABC026.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC026.TTF") format('truetype');
 }
 .mmfont-U4-ABC-026-u4abc {
     font-family: "U4-ABC-026-u4abc";
@@ -3062,7 +3062,7 @@
     font-family:"U4-ABC-027-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 027'),url("./fonts/U4ABC/U4ABC027.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC027.TTF") format('truetype');
 }
 .mmfont-U4-ABC-027-u4abc {
     font-family: "U4-ABC-027-u4abc";
@@ -3072,7 +3072,7 @@
     font-family:"U4-ABC-028-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 028'),url("./fonts/U4ABC/U4ABC028.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC028.TTF") format('truetype');
 }
 .mmfont-U4-ABC-028-u4abc {
     font-family: "U4-ABC-028-u4abc";
@@ -3082,7 +3082,7 @@
     font-family:"U4-ABC-029-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 029'),url("./fonts/U4ABC/U4ABC029.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC029.TTF") format('truetype');
 }
 .mmfont-U4-ABC-029-u4abc {
     font-family: "U4-ABC-029-u4abc";
@@ -3092,7 +3092,7 @@
     font-family:"U4-ABC-030-u4abc";
     font-style: normal;
     font-weight: 400;
-    src:local('U4 ABC 030'),url("./fonts/U4ABC/U4ABC030.TTF") format('truetype');
+    src:url("./fonts/U4ABC/U4ABC030.TTF") format('truetype');
 }
 .mmfont-U4-ABC-030-u4abc {
     font-family: "U4-ABC-030-u4abc";
@@ -3102,7 +3102,7 @@
     font-family:"U5-People-01";
     font-style: normal;
     font-weight: 400;
-    src:local('U5 People 01'),url("./fonts/U5 People/U5 People 01.TTF") format('truetype');
+    src:url("./fonts/U5 People/U5 People 01.TTF") format('truetype');
 }
 .mmfont-U5-People-01 {
     font-family: "U5-People-01";
@@ -3112,7 +3112,7 @@
     font-family:"U5-People-02";
     font-style: normal;
     font-weight: 400;
-    src:local('U5 People 02'),url("./fonts/U5 People/U5 People 02.TTF") format('truetype');
+    src:url("./fonts/U5 People/U5 People 02.TTF") format('truetype');
 }
 .mmfont-U5-People-02 {
     font-family: "U5-People-02";
@@ -3122,7 +3122,7 @@
     font-family:"U5-People-03";
     font-style: normal;
     font-weight: 400;
-    src:local('U5 People 03'),url("./fonts/U5 People/U5 People 03.TTF") format('truetype');
+    src:url("./fonts/U5 People/U5 People 03.TTF") format('truetype');
 }
 .mmfont-U5-People-03 {
     font-family: "U5-People-03";
@@ -3132,7 +3132,7 @@
     font-family:"U5-People-04";
     font-style: normal;
     font-weight: 400;
-    src:local('U5 People 04'),url("./fonts/U5 People/U5 People 04.TTF") format('truetype');
+    src:url("./fonts/U5 People/U5 People 04.TTF") format('truetype');
 }
 .mmfont-U5-People-04 {
     font-family: "U5-People-04";
@@ -3142,7 +3142,7 @@
     font-family:"U5-People-05";
     font-style: normal;
     font-weight: 400;
-    src:local('U5 People 05'),url("./fonts/U5 People/U5 People 05.TTF") format('truetype');
+    src:url("./fonts/U5 People/U5 People 05.TTF") format('truetype');
 }
 .mmfont-U5-People-05 {
     font-family: "U5-People-05";
@@ -3152,7 +3152,7 @@
     font-family:"U5-People-06";
     font-style: normal;
     font-weight: 400;
-    src:local('U5 People 06'),url("./fonts/U5 People/U5 People 06.TTF") format('truetype');
+    src:url("./fonts/U5 People/U5 People 06.TTF") format('truetype');
 }
 .mmfont-U5-People-06 {
     font-family: "U5-People-06";
@@ -3162,7 +3162,7 @@
     font-family:"U6-Animals-01";
     font-style: normal;
     font-weight: 400;
-    src:local('U6 Animals 01'),url("./fonts/U6 Animals/U6 Animals 01.TTF") format('truetype');
+    src:url("./fonts/U6 Animals/U6 Animals 01.TTF") format('truetype');
 }
 .mmfont-U6-Animals-01 {
     font-family: "U6-Animals-01";
@@ -3172,7 +3172,7 @@
     font-family:"U6-Animals-02";
     font-style: normal;
     font-weight: 400;
-    src:local('U6 Animals 02'),url("./fonts/U6 Animals/U6 Animals 02.TTF") format('truetype');
+    src:url("./fonts/U6 Animals/U6 Animals 02.TTF") format('truetype');
 }
 .mmfont-U6-Animals-02 {
     font-family: "U6-Animals-02";
@@ -3182,7 +3182,7 @@
     font-family:"U6-Animals-03";
     font-style: normal;
     font-weight: 400;
-    src:local('U6 Animals 03'),url("./fonts/U6 Animals/U6 Animals 03.TTF") format('truetype');
+    src:url("./fonts/U6 Animals/U6 Animals 03.TTF") format('truetype');
 }
 .mmfont-U6-Animals-03 {
     font-family: "U6-Animals-03";
@@ -3192,7 +3192,7 @@
     font-family:"U6-Animals-04";
     font-style: normal;
     font-weight: 400;
-    src:local('U6 Animals 04'),url("./fonts/U6 Animals/U6 Animals 04.TTF") format('truetype');
+    src:url("./fonts/U6 Animals/U6 Animals 04.TTF") format('truetype');
 }
 .mmfont-U6-Animals-04 {
     font-family: "U6-Animals-04";
@@ -3202,7 +3202,7 @@
     font-family:"U6-Animals-05";
     font-style: normal;
     font-weight: 400;
-    src:local('U6 Animals 05'),url("./fonts/U6 Animals/U6 Animals 05.TTF") format('truetype');
+    src:url("./fonts/U6 Animals/U6 Animals 05.TTF") format('truetype');
 }
 .mmfont-U6-Animals-05 {
     font-family: "U6-Animals-05";
@@ -3212,7 +3212,7 @@
     font-family:"U6-Animals-06";
     font-style: normal;
     font-weight: 400;
-    src:local('U6 Animals 06'),url("./fonts/U6 Animals/U6 Animals 06.TTF") format('truetype');
+    src:url("./fonts/U6 Animals/U6 Animals 06.TTF") format('truetype');
 }
 .mmfont-U6-Animals-06 {
     font-family: "U6-Animals-06";
@@ -3222,7 +3222,7 @@
     font-family:"U6-Animals-07";
     font-style: normal;
     font-weight: 400;
-    src:local('U6 Animals 07'),url("./fonts/U6 Animals/U6 Animals 07.TTF") format('truetype');
+    src:url("./fonts/U6 Animals/U6 Animals 07.TTF") format('truetype');
 }
 .mmfont-U6-Animals-07 {
     font-family: "U6-Animals-07";
@@ -3232,7 +3232,7 @@
     font-family:"U6-Animals-08";
     font-style: normal;
     font-weight: 400;
-    src:local('U6 Animals 08'),url("./fonts/U6 Animals/U6 Animals 08.TTF") format('truetype');
+    src:url("./fonts/U6 Animals/U6 Animals 08.TTF") format('truetype');
 }
 .mmfont-U6-Animals-08 {
     font-family: "U6-Animals-08";
