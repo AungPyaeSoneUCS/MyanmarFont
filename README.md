@@ -175,7 +175,10 @@ Keys are case-insensitive `folder/file` paths. Supported overrides: `name`,
   `<style id="mmfont-preview-faces">` tag. One scanned file = one card, and its
   face points only at that card's `/fonts/<group>/<file>` URL. The right-side
   panel controls the same sample text and typography for every card; each card
-  differs only by the font file it renders.
+  differs only by the font file it renders. The default sample is
+  `jrefrmjynfudk wdkhwpfawG cspfonf`, revealed with a shared typewriter effect
+  and caret; editing the textarea restarts it from the first character. Reduced
+  motion shows the full text immediately.
 - **View mode:** list/grid buttons in the header next to the GitHub icon.
 - **Theme:** a day/night switch, also beside the GitHub icon, toggles a `.dark`
   class on `<html>` with modern hover/select transitions across every page. The

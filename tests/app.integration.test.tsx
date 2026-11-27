@@ -1,8 +1,11 @@
 import React from "react";
-import { fireEvent, render, screen } from "@testing-library/react";
+import { act, fireEvent, render, screen } from "@testing-library/react";
 import { beforeEach, describe, expect, test, vi } from "vitest";
 import App from "@/App";
-import { DEFAULT_PREVIEW_TEXT } from "@/Context/mmfontContext";
+import {
+  DEFAULT_PREVIEW_TEXT,
+  TYPING_STEP_MS,
+} from "@/Context/mmfontContext";
 import { allFonts, fontCatalog } from "@/data/fontCatalog.generated";
 
 const localStorageMock = {
@@ -47,12 +50,29 @@ describe("App integration tests", () => {
     expect(screen.getByText("View Mode")).toBeInTheDocument();
   });
 
-  test("every font card renders the same global preview text", () => {
-    renderApp();
-    const previews = screen
-      .getAllByText(DEFAULT_PREVIEW_TEXT)
-      .filter((element) => element.tagName !== "TEXTAREA");
-    expect(previews).toHaveLength(allFonts.length);
+  test("types the same default preview text into every card", () => {
+    expect(DEFAULT_PREVIEW_TEXT).toBe("jrefrmjynfudk wdkhwpfawG cspfonf");
+    vi.useFakeTimers();
+    try {
+      const { container } = renderApp();
+      const previews = () =>
+        Array.from(container.querySelectorAll<HTMLElement>("[data-preview-text]"));
+      expect(previews()).toHaveLength(allFonts.length);
+      expect(previews().every((node) => node.textContent === "")).toBe(true);
+
+      act(() => {
+        vi.advanceTimersByTime(
+          DEFAULT_PREVIEW_TEXT.length * TYPING_STEP_MS + 100,
+        );
+      });
+
+      expect(
+        previews().every((node) => node.textContent === DEFAULT_PREVIEW_TEXT),
+      ).toBe(true);
+      expect(container.querySelectorAll(".mm-typing-caret")).toHaveLength(0);
+    } finally {
+      vi.useRealTimers();
+    }
   });
 
   test("view mode sits beside the GitHub link in the header", () => {

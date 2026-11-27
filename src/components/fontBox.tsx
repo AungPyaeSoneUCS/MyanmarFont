@@ -75,7 +75,7 @@ const copyToClipboard = async (text: string) => {
 };
 
 export const FontBox: React.FC<FontBoxProps> = React.memo(({ fontDefinition }) => {
-  const { fontSize, lineHeight, previewText } = useFontContext();
+  const { fontSize, lineHeight, typedPreviewText, isTyping } = useFontContext();
   const { showToast } = useToast();
   const [copied, setCopied] = useState(false);
   const copiedTimer = useRef<number | undefined>(undefined);
@@ -230,6 +230,7 @@ export const FontBox: React.FC<FontBoxProps> = React.memo(({ fontDefinition }) =
       {/* Font preview */}
       <div className="min-h-[90px] px-3 py-3.5 sm:px-4 sm:py-4">
         <div
+          data-preview-text
           className="break-words text-gray-900 dark:text-slate-100"
           style={{
             fontFamily: `"${fontDefinition.previewFamily}", sans-serif`,
@@ -240,7 +241,10 @@ export const FontBox: React.FC<FontBoxProps> = React.memo(({ fontDefinition }) =
             whiteSpace: "pre-wrap",
           }}
         >
-          {previewText}
+          {typedPreviewText}
+          {isTyping && (
+            <span className="mm-typing-caret" aria-hidden="true" />
+          )}
         </div>
       </div>
     </div>

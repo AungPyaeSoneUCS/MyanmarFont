@@ -11,13 +11,18 @@ import React, {
 
 export const DEFAULT_FONT_SIZE = 14;
 export const DEFAULT_LINE_HEIGHT = 1.5;
-export const DEFAULT_PREVIEW_TEXT =
-  "မြန်မာစာ ဆိုသည်မှာ မြန်မာနိုင်ငံ၏ ရုံးသုံးဘာသာစကားဖြစ်သော မြန်မာဘာသာစကားကို ရေးသားရာတွင် အသုံးပြုသည့် အက္ခရာစာပေဖြစ်သည်။ ပျူစာရေးနည်းစနစ်ကို အခြေခံ၍ ပုဂံခေတ် (၁၂ ရာစုဝန်းကျင်) တွင် စတင်ထွန်းကားလာခဲ့ပြီး ပါဠိနှင့် သက္ကတဘာသာစကားတို့၏ လွှမ်းမိုးမှုများ ပါဝင်သည်။ အဝိုင်းပုံသဏ္ဌာန်ရှိသော ဗျည်းအက္ခရာ (၃၃) လုံးနှင့် သရများဖြင့် ဖွဲ့စည်းထားကာ 'ကတ္တား - ကံ - ကိရိယာ' ဝါကျတည်ဆောက်ပုံစနစ်ကို အသုံးပြုသည်။";
+export const DEFAULT_PREVIEW_TEXT = "jrefrmjynfudk wdkhwpfawG cspfonf";
+/** Slowest per-character step; longer text speeds up to stay reasonably short. */
+export const TYPING_STEP_MS = 30;
+const TYPING_MAX_TOTAL_MS = 1200;
 
 interface FontContextProps {
   fontSize: number;
   lineHeight: number;
   previewText: string;
+  /** Portion of previewText revealed so far by the shared typing effect. */
+  typedPreviewText: string;
+  isTyping: boolean;
   grid: boolean;
   searchTerm: string;
   leftPanelCollapsed: boolean;
@@ -75,10 +80,33 @@ const asFiniteNumber = (fallback: number) => (raw: string): number => {
   return Number.isFinite(value) ? value : fallback;
 };
 
+// Split into grapheme clusters so a Myanmar base letter and its combining
+// marks are typed as one visible character instead of breaking mid-glyph.
+const segmentText = (text: string): string[] => {
+  const Segmenter = (
+    Intl as typeof Intl & {
+      Segmenter?: new (
+        locales?: string | string[],
+        options?: { granularity: "grapheme" },
+      ) => { segment(input: string): Iterable<{ segment: string }> };
+    }
+  ).Segmenter;
+
+  if (Segmenter) {
+    const segmenter = new Segmenter(undefined, { granularity: "grapheme" });
+    return Array.from(segmenter.segment(text), (part) => part.segment);
+  }
+  return Array.from(text);
+};
+
 export const FontProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [fontSize, setFontSize] = useState<number>(DEFAULT_FONT_SIZE);
   const [lineHeight, setLineHeight] = useState<number>(DEFAULT_LINE_HEIGHT);
   const [previewText, setPreviewText] = useState<string>(DEFAULT_PREVIEW_TEXT);
+  // Server and first client render both start empty, so hydration stays clean.
+  const [restored, setRestored] = useState(false);
+  const [typedPreviewText, setTypedPreviewText] = useState<string>("");
+  const [isTyping, setIsTyping] = useState(false);
   const [grid, setGrid] = useState<boolean>(false);
   const [searchTerm, setSearchTerm] = useState<string>("");
   const [leftPanelCollapsed, setLeftPanelCollapsed] = useState<boolean>(false);
@@ -98,6 +126,7 @@ export const FontProvider: React.FC<{ children: React.ReactNode }> = ({ children
     setLeftPanelCollapsed(
       readStored(StorageType.LeftPanelCollapsed, false, (raw) => raw === "true"),
     );
+    setRestored(true);
   }, []);
 
   const changeFontSize = useCallback((value: number) => {
@@ -112,6 +141,45 @@ export const FontProvider: React.FC<{ children: React.ReactNode }> = ({ children
     setPreviewText(value);
     writeStored(StorageType.PreviewText, value);
   }, []);
+
+  // One timer for the whole page: every card reads the same revealed text, so
+  // they never drift apart. Editing the textarea restarts the animation.
+  useEffect(() => {
+    if (!restored) return;
+
+    const segments = segmentText(previewText);
+    if (segments.length === 0) {
+      setTypedPreviewText("");
+      setIsTyping(false);
+      return;
+    }
+
+    if (window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches) {
+      setTypedPreviewText(previewText);
+      setIsTyping(false);
+      return;
+    }
+
+    const stepMs = Math.max(
+      12,
+      Math.min(TYPING_STEP_MS, Math.round(TYPING_MAX_TOTAL_MS / segments.length)),
+    );
+    let revealed = 0;
+    setIsTyping(true);
+    setTypedPreviewText("");
+
+    const timer = window.setInterval(() => {
+      revealed += 1;
+      setTypedPreviewText(segments.slice(0, revealed).join(""));
+      if (revealed >= segments.length) {
+        window.clearInterval(timer);
+        setIsTyping(false);
+      }
+    }, stepMs);
+
+    return () => window.clearInterval(timer);
+  }, [previewText, restored]);
+
   const toggleGrid = useCallback((value: boolean) => {
     setGrid(value);
     writeStored(StorageType.Grid, value);
@@ -133,6 +201,8 @@ export const FontProvider: React.FC<{ children: React.ReactNode }> = ({ children
       fontSize,
       lineHeight,
       previewText,
+      typedPreviewText,
+      isTyping,
       grid,
       searchTerm,
       leftPanelCollapsed,
@@ -149,6 +219,8 @@ export const FontProvider: React.FC<{ children: React.ReactNode }> = ({ children
       fontSize,
       lineHeight,
       previewText,
+      typedPreviewText,
+      isTyping,
       grid,
       searchTerm,
       leftPanelCollapsed,
