@@ -51,7 +51,7 @@ card, complete with a live preview, weight selection, CSS copy, and download.
 **Requirements:** Node.js 20+ and npm.
 
 ```bash
-git clone https://github.com/AungPyaeSoneUCS/myanmarfont.git
+git clone https://github.com/AungPyaeSoneUCS/MyanmarFont.git
 cd myanmarfont
 npm install
 npm run dev
