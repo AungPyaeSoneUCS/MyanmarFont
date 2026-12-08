@@ -3,6 +3,7 @@
 import React, { useMemo } from "react";
 import { useFontContext } from "@/Context/mmfontContext";
 import { FontList } from "./fontList";
+import { MoreSites } from "./MoreSites";
 import type { AppFontCategory } from "@/data/fontCatalog";
 import { useFontCatalog } from "@/data/useFontCatalog";
 
@@ -65,6 +66,7 @@ export const MainContent: React.FC = () => {
 
       {/* Font sections grouped by the folder names under public/fonts. */}
       <div className="space-y-6 px-3 py-5 sm:px-4 sm:py-6 lg:px-6">
+        <MoreSites />
         {filteredCatalog.length > 0 ? (
           filteredCatalog.map((group) => (
             <GroupSection key={group.key} category={group} />

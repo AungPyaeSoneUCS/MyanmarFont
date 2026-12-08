@@ -38,7 +38,7 @@ card, complete with a live preview, weight selection, CSS copy, and download.
 | | |
 | --- | --- |
 | 🔎 **Search & filter** | Instant search plus collapsible collection filters with counts. |
-| ✍️ **Live preview** | Shared preview text, font size, and line height across every card. |
+| ✍️ **Live preview** | Shared preview text plus a 10–150 px font size and line height controls. |
 | ⌨️ **Typewriter effect** | Text types itself character by character, with reduced-motion support. |
 | 🌗 **Dark mode** | Persisted light/dark theme, applied before first paint. |
 | 📋 **Copy & download** | Copy ready-to-use `@font-face` CSS or download the TTF per weight. |
@@ -219,6 +219,13 @@ GitHub Pages domain.
 | Tests | Vitest + Testing Library |
 | Delivery | Static export + GitHub Pages |
 | Extras | PWA manifest, service worker, generated icons |
+
+## Related projects
+
+- **[Myanmar Typings](https://myanmartypings.vercel.app/)** — learn Myanmar
+  Unicode typing with lessons and word games.
+- **[Myanmar Unicode Fonts](https://myanmarunicodefonts.vercel.app/)** — explore
+  Unicode fonts by style, script, and language.
 
 ## Notes on fonts
 

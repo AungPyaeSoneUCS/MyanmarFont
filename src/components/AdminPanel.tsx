@@ -8,6 +8,7 @@ import { useToast } from "@/Context/toastContext";
 import type { AppFontDefinition } from "@/data/fontCatalog";
 import { useFontCatalog } from "@/data/useFontCatalog";
 import { ADMIN_EMAIL, GITHUB_REPO_URL } from "@/data/site";
+import { MoreSites } from "./MoreSites";
 
 const MAX_FONT_BYTES = 3 * 1024 * 1024;
 const NEW_OPTION = "__new__";
@@ -193,8 +194,8 @@ export const AdminPanel: React.FC = () => {
 
   if (!isAuthenticated) {
     return (
-      <main className="flex min-h-screen items-center justify-center bg-gray-50 dark:bg-slate-950 px-4">
-        <div className="w-full max-w-sm rounded-2xl border border-gray-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-6 shadow-sm">
+      <main className="flex min-h-screen flex-col items-center justify-center gap-5 bg-gray-50 px-4 py-8 dark:bg-slate-950">
+        <div className="w-full max-w-sm rounded-2xl border border-gray-200 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-900">
           <div className="mb-6 text-center">
             <div className="mx-auto mb-3 flex h-11 w-11 items-center justify-center rounded-xl bg-black text-lg font-bold text-white dark:bg-white dark:text-black">
               M
@@ -214,7 +215,7 @@ export const AdminPanel: React.FC = () => {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
-                className="w-full rounded-xl border border-gray-200 dark:border-slate-700 bg-gray-50 dark:bg-slate-950 px-3 py-2.5 text-sm focus:border-transparent focus:outline-none focus:ring-2 focus:ring-black"
+                className="w-full rounded-xl border border-gray-200 bg-gray-50 px-3 py-2.5 text-sm text-gray-900 focus:border-transparent focus:outline-none focus:ring-2 focus:ring-black dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
               />
             </div>
             <div>
@@ -228,7 +229,7 @@ export const AdminPanel: React.FC = () => {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 required
-                className="w-full rounded-xl border border-gray-200 dark:border-slate-700 bg-gray-50 dark:bg-slate-950 px-3 py-2.5 text-sm focus:border-transparent focus:outline-none focus:ring-2 focus:ring-black"
+                className="w-full rounded-xl border border-gray-200 bg-gray-50 px-3 py-2.5 text-sm text-gray-900 focus:border-transparent focus:outline-none focus:ring-2 focus:ring-black dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
               />
             </div>
             {loginError && <p className="text-sm text-red-600">{loginError}</p>}
@@ -248,6 +249,9 @@ export const AdminPanel: React.FC = () => {
               Repository
             </a>
           </div>
+        </div>
+        <div className="w-full max-w-sm">
+          <MoreSites compact />
         </div>
       </main>
     );
@@ -289,7 +293,7 @@ export const AdminPanel: React.FC = () => {
             rows={7}
             value={previewText}
             onChange={(e) => changePreviewText(e.target.value)}
-            className="mt-4 w-full resize-none rounded-xl border border-gray-200 dark:border-slate-700 bg-gray-50 dark:bg-slate-950 px-3 py-2.5 text-sm focus:border-transparent focus:outline-none focus:ring-2 focus:ring-black"
+            className="mt-4 w-full resize-none rounded-xl border border-gray-200 bg-gray-50 px-3 py-2.5 text-sm text-gray-900 focus:border-transparent focus:outline-none focus:ring-2 focus:ring-black dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
           />
           <div className="mt-3">
             <button
@@ -341,7 +345,7 @@ export const AdminPanel: React.FC = () => {
                 value={displayName}
                 onChange={(e) => setDisplayName(e.target.value)}
                 placeholder="Auto-filled from file name"
-                className="w-full rounded-xl border border-gray-200 dark:border-slate-700 bg-gray-50 dark:bg-slate-950 px-3 py-2.5 text-sm focus:border-transparent focus:outline-none focus:ring-2 focus:ring-black"
+                className="w-full rounded-xl border border-gray-200 bg-gray-50 px-3 py-2.5 text-sm text-gray-900 focus:border-transparent focus:outline-none focus:ring-2 focus:ring-black dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
               />
             </div>
 
@@ -368,7 +372,7 @@ export const AdminPanel: React.FC = () => {
                   value={newAuthor}
                   onChange={(e) => setNewAuthor(e.target.value)}
                   placeholder="New folder name"
-                  className="mt-2 w-full rounded-xl border border-gray-200 dark:border-slate-700 bg-gray-50 dark:bg-slate-950 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-black"
+                  className="mt-2 w-full rounded-xl border border-gray-200 bg-gray-50 px-3 py-2 text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-black dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"
                 />
               )}
             </div>
@@ -464,7 +468,7 @@ export const AdminPanel: React.FC = () => {
             TrueType files. The JSON below is only needed to rename a font or
             pin its weight.
           </p>
-          <pre className="mt-3 max-h-64 overflow-auto rounded-xl bg-gray-900 dark:bg-slate-100 p-3 text-xs leading-relaxed text-gray-100">
+          <pre className="mt-3 max-h-64 overflow-auto rounded-xl bg-gray-900 p-3 text-xs leading-relaxed text-gray-100 dark:bg-slate-100 dark:text-slate-900">
             {customFonts.length === 0 ? "// Upload a font to generate optional fonts.json overrides" : exportSnippet}
           </pre>
           {customFonts.length > 0 && (
@@ -488,6 +492,10 @@ export const AdminPanel: React.FC = () => {
             This sign-in is a client-side gate for convenience, not server security.
           </p>
         </section>
+      </div>
+
+      <div className="mx-auto max-w-6xl px-4 pb-8 lg:px-6">
+        <MoreSites />
       </div>
     </main>
   );

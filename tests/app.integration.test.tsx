@@ -51,7 +51,7 @@ describe("App integration tests", () => {
   });
 
   test("types the same default preview text into every card", () => {
-    expect(DEFAULT_PREVIEW_TEXT).toBe("jrefrmjynfudk wdkhwpfawG cspfonf");
+    expect(DEFAULT_PREVIEW_TEXT).toBe("uav;i,fcspfpzG,f     ");
     vi.useFakeTimers();
     try {
       const { container } = renderApp();
@@ -73,6 +73,26 @@ describe("App integration tests", () => {
     } finally {
       vi.useRealTimers();
     }
+  });
+
+  test("preview controls expose the full 10px–150px font size range", () => {
+    renderApp();
+    const slider = screen.getByLabelText("Font size");
+    expect(slider).toHaveAttribute("min", "10");
+    expect(slider).toHaveAttribute("max", "150");
+    fireEvent.change(slider, { target: { value: "150" } });
+    expect(slider).toHaveValue("150");
+    expect(screen.getAllByText("150px").length).toBeGreaterThan(0);
+  });
+
+  test("promotes the related Myanmar tools", () => {
+    renderApp();
+    expect(
+      screen.getByRole("link", { name: /Myanmar Typings/ }),
+    ).toHaveAttribute("href", "https://myanmartypings.vercel.app/");
+    expect(
+      screen.getByRole("link", { name: /Myanmar Unicode Fonts/ }),
+    ).toHaveAttribute("href", "https://myanmarunicodefonts.vercel.app/");
   });
 
   test("view mode sits beside the GitHub link in the header", () => {

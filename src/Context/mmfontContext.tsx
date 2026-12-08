@@ -9,9 +9,14 @@ import React, {
   useState,
 } from "react";
 
+export const MIN_FONT_SIZE = 10;
+export const MAX_FONT_SIZE = 150;
 export const DEFAULT_FONT_SIZE = 14;
 export const DEFAULT_LINE_HEIGHT = 1.5;
-export const DEFAULT_PREVIEW_TEXT = "jrefrmjynfudk wdkhwpfawG cspfonf";
+// The trailing spaces are intentional: they show how each font handles spacing.
+export const DEFAULT_PREVIEW_TEXT = "uav;i,fcspfpzG,f     ";
+/** Previous default sample, migrated automatically so returning visitors see the new one. */
+const LEGACY_DEFAULT_PREVIEW_TEXT = "jrefrmjynfudk wdkhwpfawG cspfonf";
 /** Slowest per-character step; longer text speeds up to stay reasonably short. */
 export const TYPING_STEP_MS = 30;
 const TYPING_MAX_TOTAL_MS = 1200;
@@ -80,6 +85,10 @@ const asFiniteNumber = (fallback: number) => (raw: string): number => {
   return Number.isFinite(value) ? value : fallback;
 };
 
+/** Keep restored and user-picked sizes inside the supported preview range. */
+const clampFontSize = (value: number): number =>
+  Math.min(MAX_FONT_SIZE, Math.max(MIN_FONT_SIZE, Math.round(value)));
+
 // Split into grapheme clusters so a Myanmar base letter and its combining
 // marks are typed as one visible character instead of breaking mid-glyph.
 const segmentText = (text: string): string[] => {
@@ -114,13 +123,25 @@ export const FontProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   useEffect(() => {
     setFontSize(
-      readStored(StorageType.FontSize, DEFAULT_FONT_SIZE, asFiniteNumber(DEFAULT_FONT_SIZE)),
+      clampFontSize(
+        readStored(StorageType.FontSize, DEFAULT_FONT_SIZE, asFiniteNumber(DEFAULT_FONT_SIZE)),
+      ),
     );
     setLineHeight(
       readStored(StorageType.LineHeight, DEFAULT_LINE_HEIGHT, asFiniteNumber(DEFAULT_LINE_HEIGHT)),
     );
     // An empty string is a valid (cleared) preview — unlike the old truthy check.
-    setPreviewText(readStored(StorageType.PreviewText, DEFAULT_PREVIEW_TEXT, (raw) => raw));
+    const storedPreviewText = readStored(
+      StorageType.PreviewText,
+      DEFAULT_PREVIEW_TEXT,
+      (raw) => raw,
+    );
+    if (storedPreviewText === LEGACY_DEFAULT_PREVIEW_TEXT) {
+      setPreviewText(DEFAULT_PREVIEW_TEXT);
+      writeStored(StorageType.PreviewText, DEFAULT_PREVIEW_TEXT);
+    } else {
+      setPreviewText(storedPreviewText);
+    }
     setGrid(readStored(StorageType.Grid, false, (raw) => raw === "true"));
     setSearchTerm(readStored(StorageType.SearchTerm, "", (raw) => raw));
     setLeftPanelCollapsed(
@@ -130,8 +151,9 @@ export const FontProvider: React.FC<{ children: React.ReactNode }> = ({ children
   }, []);
 
   const changeFontSize = useCallback((value: number) => {
-    setFontSize(value);
-    writeStored(StorageType.FontSize, value);
+    const nextSize = clampFontSize(value);
+    setFontSize(nextSize);
+    writeStored(StorageType.FontSize, nextSize);
   }, []);
   const changeLineHeight = useCallback((value: number) => {
     setLineHeight(value);

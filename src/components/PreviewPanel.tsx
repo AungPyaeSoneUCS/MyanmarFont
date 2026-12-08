@@ -5,8 +5,12 @@ import {
   DEFAULT_FONT_SIZE,
   DEFAULT_LINE_HEIGHT,
   DEFAULT_PREVIEW_TEXT,
+  MAX_FONT_SIZE,
+  MIN_FONT_SIZE,
   useFontContext,
 } from "@/Context/mmfontContext";
+
+const FONT_SIZE_PRESETS = [MIN_FONT_SIZE, DEFAULT_FONT_SIZE, 24, 48, 96, MAX_FONT_SIZE];
 
 interface PreviewPanelProps {
   isOpen: boolean;
@@ -74,22 +78,41 @@ export const PreviewPanel: React.FC<PreviewPanelProps> = ({ isOpen, onClose }) =
                 <label className="text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-400">
                   Font Size
                 </label>
-                <span className="rounded-md bg-gray-100 dark:bg-slate-800 px-2 py-0.5 font-mono text-sm font-bold text-black">
+                <span className="rounded-md bg-gray-100 px-2 py-0.5 font-mono text-sm font-bold text-black dark:bg-slate-800 dark:text-white">
                   {fontSize}px
                 </span>
               </div>
               <input
                 type="range"
-                min="10"
-                max="32"
+                min={MIN_FONT_SIZE}
+                max={MAX_FONT_SIZE}
+                step={1}
                 value={fontSize}
                 onChange={(e) => changeFontSize(Number(e.target.value))}
                 aria-label="Font size"
                 className="h-2 w-full cursor-pointer appearance-none rounded-full bg-gray-200 dark:bg-slate-700 accent-black"
               />
               <div className="mt-1 flex justify-between text-xs text-gray-400 dark:text-slate-500">
-                <span>10px</span>
-                <span>32px</span>
+                <span>{MIN_FONT_SIZE}px</span>
+                <span>{MAX_FONT_SIZE}px</span>
+              </div>
+              <div className="mt-2 flex flex-wrap gap-1">
+                {FONT_SIZE_PRESETS.map((size) => (
+                  <button
+                    key={size}
+                    type="button"
+                    onClick={() => changeFontSize(size)}
+                    aria-label={`Set font size to ${size}px`}
+                    aria-pressed={fontSize === size}
+                    className={`rounded-md px-2 py-1 text-xs font-medium transition-colors ${
+                      fontSize === size
+                        ? "bg-black text-white dark:bg-white dark:text-black"
+                        : "bg-gray-100 text-gray-600 hover:bg-gray-200 hover:text-gray-900 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700 dark:hover:text-white"
+                    }`}
+                  >
+                    {size}
+                  </button>
+                ))}
               </div>
             </div>
 
@@ -98,7 +121,7 @@ export const PreviewPanel: React.FC<PreviewPanelProps> = ({ isOpen, onClose }) =
                 <label className="text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-400">
                   Line Height
                 </label>
-                <span className="rounded-md bg-gray-100 dark:bg-slate-800 px-2 py-0.5 font-mono text-sm font-bold text-black">
+                <span className="rounded-md bg-gray-100 px-2 py-0.5 font-mono text-sm font-bold text-black dark:bg-slate-800 dark:text-white">
                   {lineHeight}
                 </span>
               </div>

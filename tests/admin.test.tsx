@@ -34,4 +34,14 @@ describe("admin page", () => {
       "/",
     );
   });
+
+  test("promotes the related Myanmar tools on the login screen", () => {
+    renderAdmin();
+    expect(
+      screen.getByRole("link", { name: /Myanmar Typings/ }),
+    ).toHaveAttribute("href", "https://myanmartypings.vercel.app/");
+    expect(
+      screen.getByRole("link", { name: /Myanmar Unicode Fonts/ }),
+    ).toHaveAttribute("href", "https://myanmarunicodefonts.vercel.app/");
+  });
 });

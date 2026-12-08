@@ -229,22 +229,25 @@ export const FontBox: React.FC<FontBoxProps> = React.memo(({ fontDefinition }) =
 
       {/* Font preview */}
       <div className="min-h-[90px] px-3 py-3.5 sm:px-4 sm:py-4">
-        <div
-          data-preview-text
-          className="break-words text-gray-900 dark:text-slate-100"
-          style={{
-            fontFamily: `"${fontDefinition.previewFamily}", sans-serif`,
-            fontSize: fontSize + "px",
-            lineHeight: lineHeight,
-            fontWeight: selected.weight,
-            fontStyle: selected.italic ? "italic" : "normal",
-            whiteSpace: "pre-wrap",
-          }}
-        >
-          {typedPreviewText}
-          {isTyping && (
-            <span className="mm-typing-caret" aria-hidden="true" />
-          )}
+        <div className="scrollbar-thin max-h-[min(60vh,480px)] overflow-y-auto overflow-x-hidden pr-1">
+          <div
+            data-preview-text
+            className="break-words text-gray-900 dark:text-slate-100"
+            style={{
+              fontFamily: `"${fontDefinition.previewFamily}", sans-serif`,
+              fontSize: fontSize + "px",
+              lineHeight: lineHeight,
+              fontWeight: selected.weight,
+              fontStyle: selected.italic ? "italic" : "normal",
+              whiteSpace: "pre-wrap",
+              overflowWrap: "anywhere",
+            }}
+          >
+            {typedPreviewText}
+            {isTyping && (
+              <span className="mm-typing-caret" aria-hidden="true" />
+            )}
+          </div>
         </div>
       </div>
     </div>
